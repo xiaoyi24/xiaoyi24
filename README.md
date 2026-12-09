@@ -1,4 +1,4 @@
-<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/research-lab-still.png"><img src="./assets/research-lab.gif" alt="Yi Xiao, Sun Yat-sen University and arcSYSu Lab. A pixel-art MicroDuck walks between a terminal and a tiled kernel."></picture>
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/research-lab-still.png"><img src="./assets/research-lab.gif" alt="Yi Xiao, Sun Yat-sen University and arcSYSu Lab. A blue bipedal MicroDuck walks between a terminal and a tiled kernel."></picture>
 
 <table>
 <tr>
@@ -54,6 +54,10 @@ Third author · Under review
 </p>
 
 ## GitHub playground
+
+![MicroDuck walking across my GitHub contribution calendar. The robot pauses on each active date.](./assets/profile-microduck.svg)
+
+My illustrated [MicroDuck](https://pollen-robotics.com/microduck/) visits each day I contributed, from oldest to newest. The calendar and route refresh together every week.
 
 ![GitHub overview, public PRs and issues, and current and longest contribution streaks](./assets/profile-stats.svg)
 

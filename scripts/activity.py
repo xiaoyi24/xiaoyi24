@@ -4,6 +4,8 @@ from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
 import re
+
+from microduck_walk import walk_svg
 from urllib.request import Request, urlopen
 
 
@@ -87,3 +89,4 @@ if __name__ == "__main__":
     days = calendar_days()
     path = Path(__file__).resolve().parents[1] / "assets" / "activity.svg"
     path.write_text(render(days),encoding="utf-8")
+    path.with_name("profile-microduck.svg").write_text(walk_svg(days), encoding="utf-8")
