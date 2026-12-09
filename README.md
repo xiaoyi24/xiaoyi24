@@ -37,11 +37,11 @@ AgentSkills '26 Workshop at ACM CAIS 2026 · [Code](https://github.com/Nexa-Lang
 
 ## Kernel generation
 
-**What is the optimizer allowed to change?** A compiler can transform a given program. A runtime scheduler can change when tasks run and which resources they use. With agent-driven kernel generation, the implementation itself becomes a design choice: the agent can rewrite how work is tiled, where data is reused, or which operations are fused.
+**What is the optimizer allowed to change?** A compiler can transform a given program. A runtime scheduler can decide when tasks run and which resources they use. My current focus is kernel rewriting: the agent can change how a kernel tiles its work or reuses data.
 
-![Expanding the scope of optimization. Illustrative ranges from my slide: compiler optimization, 1–3%; runtime scheduling, 10–30%; kernel rewriting, 100–300%.](./assets/kernel-optimization-scope.png)
+**Program generation (PG)** opens up a broader question. Given the same task, could an agent choose a different computation graph so that an intermediate tensor never needs to be written to memory? The relevant test at that point is end-to-end runtime. I would verify the outputs first, then compare programs on the same hardware and inputs against a defined baseline.
 
-My research question is when that extra freedom pays off. I would first check numerical correctness against a reference, then compare each candidate with a specified baseline on the same hardware and inputs.
+![Four optimization scopes. Illustrative ranges: compiler optimization 1–3%, runtime scheduling 10–30%, and kernel rewriting 100–200%. Program generation (PG) can restructure the whole computation.](./assets/program-generation-scope.png)
 
 *Experiment write-up to follow.*
 
