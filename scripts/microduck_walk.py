@@ -2,6 +2,36 @@
 from datetime import date, timedelta
 from math import hypot
 
+SANS = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+MONO = "'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace"
+
+WALK_THEMES = {
+    "dark": {
+        "bg": "#0d1117",
+        "panel": "#161b22",
+        "border": "#263042",
+        "eyebrow": "#38bdf8",
+        "title": "#f0f6fc",
+        "stat": "#34d399",
+        "muted": "#94a3b8",
+        "shadow": "#020617",
+        "palette": ["#161b22", "#0c4a6e", "#0284c7", "#38bdf8", "#34d399"],
+        "cell_stroke": "#212938",
+    },
+    "light": {
+        "bg": "#ffffff",
+        "panel": "#f1f5f9",
+        "border": "#cbd5e1",
+        "eyebrow": "#0284c7",
+        "title": "#0f172a",
+        "stat": "#059669",
+        "muted": "#475569",
+        "shadow": "#94a3b8",
+        "palette": ["#e2e8f0", "#bae6fd", "#38bdf8", "#0284c7", "#059669"],
+        "cell_stroke": "#cbd5e1",
+    },
+}
+
 
 def robot(stride: float = 0) -> str:
     """Original side-view illustration, in a 100 by 104 coordinate system."""
@@ -37,15 +67,17 @@ def robot(stride: float = 0) -> str:
     """.strip()
 
 
-def walk_svg(days: list[tuple[date, int, int]], *, animated: bool = True) -> str:
+def walk_svg(days: list[tuple[date, int, int]], *, animated: bool = True, theme: str = "light") -> str:
+    c = WALK_THEMES[theme]
     start, end = days[0][0], days[-1][0]
     sunday = start - timedelta(days=(start.weekday() + 1) % 7)
-    palette = ["#f0e3c4", "#f8d97a", "#edb632", "#ca871d", "#955913"]
+    palette = c["palette"]
     cells, months, stops = [], [], []
     for day, level, count in days:
         x = 46 + ((day - sunday).days // 7) * 17
         y = 163 + ((day.weekday() + 1) % 7) * 17
-        cells.append(f'<rect x="{x}" y="{y}" width="14" height="14" rx="3" fill="{palette[level]}"><title>{day}: {count} contributions</title></rect>')
+        stroke = f' stroke="{c["cell_stroke"]}" stroke-width="0.6"' if level == 0 else ""
+        cells.append(f'<rect x="{x}" y="{y}" width="14" height="14" rx="3" fill="{palette[level]}"{stroke}><title>{day}: {count} contributions</title></rect>')
         if day.day <= 7 and day.weekday() == 6 and x < 925:
             months.append(f'<text x="{x}" y="147" class="small">{day:%b}</text>')
         if count:
@@ -55,7 +87,6 @@ def walk_svg(days: list[tuple[date, int, int]], *, animated: bool = True) -> str
     keyframes = ""
     seconds = 0.0
     if animated and len(positions) > 1:
-        # Stop on active dates in chronological order. Inactive cells are only crossed in transit.
         frames = [(0.0, first_x, first_y)]
         for x, y in positions:
             _, last_x, last_y = frames[-1]
@@ -66,14 +97,17 @@ def walk_svg(days: list[tuple[date, int, int]], *, animated: bool = True) -> str
             seconds += 0.44
             frames.append((seconds, x, y))
         keyframes = "@keyframes visit{" + "".join(
-            f"{100*t/seconds:.5f}%{{transform:translate({x}px,{y}px)}}" for t,x,y in frames
+            f"{100*t/seconds:.5f}%{{transform:translate({x}px,{y}px)}}" for t, x, y in frames
         ) + "}"
     move = f".walker{{animation:visit {seconds:.2f}s linear infinite}}" if keyframes else ""
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="990" height="317" viewBox="0 0 990 317" role="img">
 <title>MicroDuck visits {len(stops)} active days on Yi Xiao’s contribution calendar</title>
 <desc>Each square is a day. The robot pauses on days with contributions in chronological order.</desc>
 <style>
-text{{font-family:Arial,sans-serif;fill:#372919}}.small{{font:13px monospace;fill:#6d5534}}
+text{{font-family:{SANS};fill:{c['title']}}}
+.small{{font:12.5px {MONO};fill:{c['muted']}}}
+.eyebrow{{font:700 11.5px {MONO};fill:{c['eyebrow']}}}
+.stat{{font:700 20px {SANS};fill:{c['stat']}}}
 .walker{{transform:translate({first_x}px,{first_y}px)}}
 {keyframes}
 @keyframes step{{from{{transform:rotate(-13deg)}}to{{transform:rotate(13deg)}}}}
@@ -82,16 +116,16 @@ text{{font-family:Arial,sans-serif;fill:#372919}}.small{{font:13px monospace;fil
 .back-leg{{animation:step .32s ease-in-out infinite alternate-reverse}}}}
 </style>
 <defs><g id="robot">{robot()}</g></defs>
-<rect width="990" height="317" rx="18" fill="#fff8e4"/>
-<rect x="23" y="16" width="82" height="88" rx="16" fill="#ffe49c"/>
-<svg x="25" y="17" width="80" height="86" viewBox="9 0 84 104"><use href="#robot"/></svg>
-<text x="124" y="44" class="small" style="fill:#80511a">MICRODUCK  /  GITHUB PLAYGROUND</text>
-<text x="122" y="82" font-size="34" font-weight="bold">Contribution walk</text>
-<text x="951" y="54" text-anchor="end" font-size="21" fill="#7c490f">{len(stops)} active days</text>
-<text x="951" y="80" text-anchor="end" class="small">{start:%b %d, %Y} – {end:%b %d, %Y}</text>
+<rect x="0.5" y="0.5" width="989" height="316" rx="16" fill="{c['bg']}" stroke="{c['border']}" stroke-width="1"/>
+<rect x="24" y="18" width="84" height="88" rx="14" fill="{c['panel']}" stroke="{c['border']}" stroke-width="1"/>
+<svg x="26" y="19" width="80" height="86" viewBox="9 0 84 104"><use href="#robot"/></svg>
+<text x="126" y="42" class="eyebrow">MICRODUCK  ·  LIVE CONTRIBUTION WALK</text>
+<text x="126" y="80" font-size="31" font-weight="800">Contribution Telemetry Walk</text>
+<text x="954" y="52" text-anchor="end" class="stat">{len(stops)} active days</text>
+<text x="954" y="78" text-anchor="end" class="small">{start:%b %d, %Y} – {end:%b %d, %Y}</text>
 {"".join(months)}{"".join(cells)}
-<g class="walker"><ellipse rx="10" ry="4" fill="#8d6b35" opacity=".7"/>
+<g class="walker"><ellipse rx="10" ry="4" fill="{c['shadow']}" opacity=".55"/>
 <g transform="translate(-26,-52) scale(.52)"><use href="#robot"/></g></g>
-<text x="46" y="299" class="small">One square per day · Brighter tiles mark more contributions</text>
+<text x="46" y="299" class="small">One square per day · Brighter cyan/emerald tiles mark higher contribution days</text>
 </svg>
 """

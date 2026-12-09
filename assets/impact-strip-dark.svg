@@ -2,23 +2,43 @@
   <title>Research and academic impact metrics for Yi Xiao</title>
   
   <rect x="0.5" y="0.5" width="227" height="115" rx="12" fill="#161b22" stroke="#263042" stroke-width="1"/>
-  <rect x="16" y="12" width="38" height="3.5" rx="1.75" fill="#38bdf8"/>
-  <text x="16" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start" >+58%</text>
-  <text x="16" y="78" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" >Claude Code Pass@1</text>
-  <text x="16" y="98" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start" >21.1% → 33.3% · SkCC (CAIS &#x27;26)</text>
+  <rect x="16" y="12" width="44" height="3.5" rx="1.75" fill="#38bdf8">
+    <animate attributeName="width" values="32;76;32" dur="3.4s" begin="0.00s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="208" cy="18" r="3.2" fill="#38bdf8">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="0.00s" repeatCount="indefinite"/>
+  </circle>
+  <text x="16" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start">+58%</text>
+  <text x="16" y="78" fill="#38bdf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start">Claude Code Pass@1</text>
+  <text x="16" y="98" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start">21.1% → 33.3% · SkCC (CAIS &#x27;26)</text>
   <rect x="244.5" y="0.5" width="227" height="115" rx="12" fill="#161b22" stroke="#263042" stroke-width="1"/>
-  <rect x="260" y="12" width="38" height="3.5" rx="1.75" fill="#818cf8"/>
-  <text x="260" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start" >3 Papers</text>
-  <text x="260" y="78" fill="#818cf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" >Published &amp; In Review</text>
-  <text x="260" y="98" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start" >1 ACM CAIS &#x27;26 · 2 Manuscripts</text>
+  <rect x="260" y="12" width="44" height="3.5" rx="1.75" fill="#818cf8">
+    <animate attributeName="width" values="32;76;32" dur="3.4s" begin="0.45s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="452" cy="18" r="3.2" fill="#818cf8">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="0.45s" repeatCount="indefinite"/>
+  </circle>
+  <text x="260" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start">3 Papers</text>
+  <text x="260" y="78" fill="#818cf8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start">Published &amp; In Review</text>
+  <text x="260" y="98" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start">1 ACM CAIS &#x27;26 · 2 Manuscripts</text>
   <rect x="488.5" y="0.5" width="227" height="115" rx="12" fill="#161b22" stroke="#263042" stroke-width="1"/>
-  <rect x="504" y="12" width="38" height="3.5" rx="1.75" fill="#34d399"/>
-  <text x="504" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start" >&lt;10 ms</text>
-  <text x="504" y="78" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" >Rust Skill Compiler</text>
-  <text x="504" y="98" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start" >94.8% Sec · 10–46% Token Cut</text>
+  <rect x="504" y="12" width="44" height="3.5" rx="1.75" fill="#34d399">
+    <animate attributeName="width" values="32;76;32" dur="3.4s" begin="0.90s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="696" cy="18" r="3.2" fill="#34d399">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="0.90s" repeatCount="indefinite"/>
+  </circle>
+  <text x="504" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start">&lt;10 ms</text>
+  <text x="504" y="78" fill="#34d399" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start">Rust Skill Compiler</text>
+  <text x="504" y="98" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start">94.8% Sec · 10–46% Token Cut</text>
   <rect x="732.5" y="0.5" width="227" height="115" rx="12" fill="#161b22" stroke="#263042" stroke-width="1"/>
-  <rect x="748" y="12" width="38" height="3.5" rx="1.75" fill="#fbbf24"/>
-  <text x="748" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start" >Top 15%</text>
-  <text x="748" y="78" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" >SYSU CS · 88+ Avg</text>
-  <text x="748" y="98" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start" >CCEC 2nd · MCM HM · Silver</text>
+  <rect x="748" y="12" width="44" height="3.5" rx="1.75" fill="#fbbf24">
+    <animate attributeName="width" values="32;76;32" dur="3.4s" begin="1.35s" repeatCount="indefinite"/>
+  </rect>
+  <circle cx="940" cy="18" r="3.2" fill="#fbbf24">
+    <animate attributeName="opacity" values="1;0.25;1" dur="2.2s" begin="1.35s" repeatCount="indefinite"/>
+  </circle>
+  <text x="748" y="54" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start">Top 15%</text>
+  <text x="748" y="78" fill="#fbbf24" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start">SYSU CS · 88+ Avg</text>
+  <text x="748" y="98" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start">CCEC 2nd · MCM HM · Silver</text>
 </svg>
