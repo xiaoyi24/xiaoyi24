@@ -1,11 +1,12 @@
 <picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/research-lab-still.png"><img src="./assets/research-lab.gif" alt="Yi Xiao, Sun Yat-sen University and arcSYSu Lab. A blue bipedal MicroDuck walks between a terminal and a tiled kernel."></picture>
 
-I'm **Yi Xiao**, a computer science undergraduate at Sun Yat-sen University and a member of arcSYSu Lab. I work on **AI agents, code generation, and embodied AI**. My current research asks how an agent can use feedback from real hardware to improve the kernels it writes.
+I'm **Yi Xiao**, a computer science undergraduate at Sun Yat-sen University working with arcSYSu Lab. I study how agents improve through feedback. Three settings drew me to this question: **people** can teach an agent a skill, **robots** can try a movement in simulation, and **systems** can run the code an agent writes. My current focus is kernel generation and optimization.
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://arxiv.org/abs/2605.03353"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/skcc-feature.png"><img src="./assets/skcc-feature.gif" alt="SkCC · Published at the AgentSkills ’26 Workshop"></picture></a><br>I co-authored SkCC and worked on its implementation and evaluation. In our paired SkillsBench evaluation on Claude Code, pass@1 rose from <strong>21.1% with the original skills to 33.3% with SkCC</strong>.<br><a href="https://arxiv.org/abs/2605.03353">Read the paper</a> · <a href="https://github.com/Nexa-Language/Skill-Compiler">Code</a></td>
-<td width="50%" valign="top"><a href="#kernel-research"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/kernel-feature.png"><img src="./assets/kernel-feature.gif" alt="Kernel generation · Current research"></picture></a><br>I study the step after code generation: how an agent uses a correctness check and a hardware timing result to choose its next kernel edit.<br><a href="#kernel-research">My experimental approach ↓</a></td>
+<td width="50%" valign="top"><a href="https://arxiv.org/abs/2605.03353"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/skcc-feature.png"><img src="./assets/skcc-feature.gif" alt="SkCC · Published at the AgentSkills ’26 Workshop"></picture></a><br><strong>58% relative gain in Claude Code pass@1 on SkillsBench.</strong> In our paired evaluation, Claude Code passed 21.1% of tasks with the original skills and 33.3% with SkCC-compiled skills. I contributed to the implementation and evaluation.<br><a href="https://arxiv.org/abs/2605.03353">Read the paper</a> · <a href="https://github.com/Nexa-Language/Skill-Compiler">Code</a></td>
+<td width="50%" valign="top"><a name="kernel-research"></a><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/kernel-feature.png"><img src="./assets/kernel-feature.gif" alt="Kernel generation · Current research"></picture><br>I study how an agent chooses its next edit after checking a kernel’s output and measuring its runtime on hardware.<br><em>Experiment write-up to follow.</em>
+</td>
 </tr>
 </table>
 
@@ -16,37 +17,37 @@ I'm **Yi Xiao**, a computer science undergraduate at Sun Yat-sen University and 
   <a href="mailto:xiaoy398@mail2.sysu.edu.cn"><img src="./assets/email.png" width="104" alt="Email"></a>
 </p>
 
+For research collaborations and internships, [reach me at xiaoy398@mail2.sysu.edu.cn](mailto:xiaoy398@mail2.sysu.edu.cn).
+
 ## Papers
+
+### Published
 
 **[SkCC: Portable and Secure Skill Compilation for Cross-Framework LLM Agents](https://arxiv.org/abs/2605.03353)**<br>
 Yipeng Ouyang, **Yi Xiao**, Yuhao Gu, Xianwei Zhang<br>
 AgentSkills '26 Workshop at ACM CAIS 2026 · [Code](https://github.com/Nexa-Language/Skill-Compiler)
 
+### Manuscripts
+
 **GraphSkill: Topology-Aware Dynamic Skill Routing for LLM Agents via Graph-Enhanced Retrieval**<br>
-Second author · Manuscript · I worked on the implementation and experiments for routing skills using their dependencies and conflicts. [Code](https://github.com/ouyangyipeng/Graph-Skill)
+**Second author.** I contributed to the routing implementation and experiments. The router selects skills for a task by tracing dependencies and resolving conflicts. [Code](https://github.com/ouyangyipeng/Graph-Skill) · [My architecture diagram](https://github.com/ouyangyipeng/Graph-Skill/blob/main/docs/diagrams/graphskill-2.2.drawio)
 
 **CAPER: SLO-Driven Cross-Layer GPU Resource Arbitration across Application Frameworks**<br>
-Third author · Under review
-
-## Kernel research
-
-In each round I check the candidate kernel against a reference implementation, then time it against the baseline on the same hardware, inputs, and timing setup. A failed correctness check rules out an edit. A correct but slower kernel is more interesting: it gives the agent evidence to reconsider *why* it expected that edit to help.
+**Third author** · Under review
 
 ## Selected projects
 
 **[YatCC · Online lab and embodied AI workspace](https://yatcc-ai.com/cases/embodied/)**<br>
-I helped design and build **YatCC-OL** and **YatCC-Embodied**. In the MicroDuck workspace, a visitor can test walking and turning policies in simulation and prepare a training configuration. Our YatCC team earned **second prize** in the Compilers and Programming Languages track of the CCEC 2026 teaching case competition.
+I helped design and build **YatCC-OL**, the online lab, and **YatCC-Embodied**, the robotics workspace. In the MicroDuck simulation you can give the robot a turn command and watch how its gait changes.
+
+**Team award** · CCEC 2026 teaching case competition, second prize in the Compilers and Programming Languages track.
 
 <a href="https://yatcc-ai.com/cases/embodied/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/microduck-motion.png"><img src="./assets/microduck-motion.gif" alt="An illustrated MicroDuck walks and turns. Open the YatCC embodied AI simulation."></picture></a>
-
-My interest in agent self-improvement spans **people, robots, and systems**. SkCC and GraphSkill grew out of a question about sharing human know-how across tools. With MicroDuck I can observe a policy through the robot's movements. With kernels I can test an agent's decisions directly against correctness checks and timing measurements.
 
 ## Honors
 
 - **2026 Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling** — Honorable Mention.
 - **China Undergraduate Mathematical Contest in Modeling** — Provincial third prize.
-
-I welcome research collaborations and internship inquiries in agent systems, kernel generation, and embodied AI. [Email me](mailto:xiaoy398@mail2.sysu.edu.cn).
 
 ## GitHub playground
 
