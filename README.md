@@ -41,7 +41,7 @@ AgentSkills '26 Workshop at ACM CAIS 2026 · [Code](https://github.com/Nexa-Lang
 
 **Program generation (PG)** opens up a broader question. Given the same task, could an agent choose a different computation graph so that an intermediate tensor never needs to be written to memory? The relevant test at that point is end-to-end runtime. I would verify the outputs first, then compare programs on the same hardware and inputs against a defined baseline.
 
-![Four optimization scopes. Illustrative ranges: compiler optimization 1–3%, runtime scheduling 10–30%, and kernel rewriting 100–200%. Program generation (PG) can restructure the whole computation.](./assets/program-generation-scope.png)
+![Four optimization scopes. Illustrative ranges: compiler optimization 1–3%, runtime scheduling 10–30%, kernel rewriting 100–200%, and program generation (PG) 200%–∞. The open upper bound is illustrative; benchmarks are pending.](./assets/program-generation-scope.png)
 
 *Experiment write-up to follow.*
 
