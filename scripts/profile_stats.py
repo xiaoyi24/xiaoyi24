@@ -22,7 +22,8 @@ PANEL = "#fff1cd"
 
 def api(path: str, **params: str | int):
     headers = {"User-Agent": "xiaoyi24-profile", "Accept": "application/vnd.github+json"}
-    if token := os.getenv("GITHUB_TOKEN"):
+    # 仓库令牌只用于仓库数据，跨仓库的公开 Issue 和 PR 通过匿名搜索获取。
+    if path != "search/issues" and (token := os.getenv("GITHUB_TOKEN")):
         headers["Authorization"] = f"Bearer {token}"
     req = Request(f"https://api.github.com/{path}?{urlencode(params)}", headers=headers)
     with urlopen(req, timeout=30) as response:
