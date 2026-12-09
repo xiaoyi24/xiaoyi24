@@ -1,4 +1,4 @@
-![Yi Xiao (Owen), Sun Yat-sen University and arcSYSu Lab. A pixel-art MicroDuck walks between a terminal and a tiled kernel.](./assets/owen-lab.gif)
+![Yi Xiao, Sun Yat-sen University and arcSYSu Lab. A pixel-art MicroDuck walks between a terminal and a tiled kernel.](./assets/research-lab.gif)
 
 <table>
 <tr>
@@ -14,7 +14,7 @@
   <a href="mailto:xiaoy398@mail2.sysu.edu.cn"><img src="./assets/email.png" width="104" alt="Email"></a>
 </p>
 
-I'm Owen, a computer science undergraduate at Sun Yat-sen University and a member of arcSYSu Lab. I started out working on agent skills and now spend most of my time on code generation. I'm interested in recursive self-improvement and in three places an agent can learn from feedback: **people** can share a procedure that worked, **robots** can try a movement in simulation, and **systems** let us run the code and measure what changed.
+I'm Yi Xiao, a computer science undergraduate at Sun Yat-sen University and a member of arcSYSu Lab. I started out working on agent skills and now spend most of my time on code generation. I'm interested in recursive self-improvement and in three places an agent can learn from feedback: **people** can share a procedure that worked, **robots** can try a movement in simulation, and **systems** let us run the code and measure what changed.
 
 ## Selected projects
 
