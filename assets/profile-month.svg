@@ -1,53 +1,53 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 218" role="img"><title>The last 31 days</title>
-<rect x="0" y="0" width="990" height="218" rx="18" fill="#211e30"/>
-<text x="24" y="34" fill="#fff4ed" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="23">The last 31 days</text>
-<text x="24" y="59" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15">37 contributions · Nov 09 – Dec 09, 2026</text>
-<rect x="60" y="170.0" width="892" height="1" rx="0" fill="#514a61"/>
-<text x="22" y="174.0" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">0</text>
-<rect x="60" y="127.0" width="892" height="1" rx="0" fill="#514a61"/>
-<text x="22" y="131.0" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">10</text>
-<rect x="60" y="84.0" width="892" height="1" rx="0" fill="#514a61"/>
-<text x="22" y="88.0" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">20</text>
-<polygon points="60,170 60.00,170.00 89.73,170.00 119.47,170.00 149.20,170.00 178.93,170.00 208.67,170.00 238.40,170.00 268.13,170.00 297.87,170.00 327.60,170.00 357.33,170.00 387.07,170.00 416.80,170.00 446.53,170.00 476.27,84.00 506.00,170.00 535.73,170.00 565.47,170.00 595.20,170.00 624.93,170.00 654.67,170.00 684.40,170.00 714.13,170.00 743.87,157.10 773.60,170.00 803.33,170.00 833.07,170.00 862.80,170.00 892.53,170.00 922.27,170.00 952.00,109.80 952,170" fill="#c1abff" opacity=".18"/>
-<polyline points="60.00,170.00 89.73,170.00 119.47,170.00 149.20,170.00 178.93,170.00 208.67,170.00 238.40,170.00 268.13,170.00 297.87,170.00 327.60,170.00 357.33,170.00 387.07,170.00 416.80,170.00 446.53,170.00 476.27,84.00 506.00,170.00 535.73,170.00 565.47,170.00 595.20,170.00 624.93,170.00 654.67,170.00 684.40,170.00 714.13,170.00 743.87,157.10 773.60,170.00 803.33,170.00 833.07,170.00 862.80,170.00 892.53,170.00 922.27,170.00 952.00,109.80" fill="none" stroke="#c1abff" stroke-width="3" stroke-linejoin="round"/>
+<rect x="0" y="0" width="990" height="218" rx="18" fill="#fffaec"/>
+<text x="24" y="34" fill="#392c1b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="23">The last 31 days</text>
+<text x="24" y="59" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15">37 contributions · Nov 09 – Dec 09, 2026</text>
+<rect x="60" y="170.0" width="892" height="1" rx="0" fill="#deceae"/>
+<text x="22" y="174.0" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">0</text>
+<rect x="60" y="127.0" width="892" height="1" rx="0" fill="#deceae"/>
+<text x="22" y="131.0" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">10</text>
+<rect x="60" y="84.0" width="892" height="1" rx="0" fill="#deceae"/>
+<text x="22" y="88.0" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">20</text>
+<polygon points="60,170 60.00,170.00 89.73,170.00 119.47,170.00 149.20,170.00 178.93,170.00 208.67,170.00 238.40,170.00 268.13,170.00 297.87,170.00 327.60,170.00 357.33,170.00 387.07,170.00 416.80,170.00 446.53,170.00 476.27,84.00 506.00,170.00 535.73,170.00 565.47,170.00 595.20,170.00 624.93,170.00 654.67,170.00 684.40,170.00 714.13,170.00 743.87,157.10 773.60,170.00 803.33,170.00 833.07,170.00 862.80,170.00 892.53,170.00 922.27,170.00 952.00,109.80 952,170" fill="#b15e10" opacity=".18"/>
+<polyline points="60.00,170.00 89.73,170.00 119.47,170.00 149.20,170.00 178.93,170.00 208.67,170.00 238.40,170.00 268.13,170.00 297.87,170.00 327.60,170.00 357.33,170.00 387.07,170.00 416.80,170.00 446.53,170.00 476.27,84.00 506.00,170.00 535.73,170.00 565.47,170.00 595.20,170.00 624.93,170.00 654.67,170.00 684.40,170.00 714.13,170.00 743.87,157.10 773.60,170.00 803.33,170.00 833.07,170.00 862.80,170.00 892.53,170.00 922.27,170.00 952.00,109.80" fill="none" stroke="#b15e10" stroke-width="3" stroke-linejoin="round"/>
 <style>@keyframes trace{0%{stroke-dashoffset:12}85%,100%{stroke-dashoffset:-100}}.trace{display:none}@media(prefers-reduced-motion:no-preference){.trace{display:inline;animation:trace 9s linear infinite}}</style>
-<polyline class="trace" points="60.00,170.00 89.73,170.00 119.47,170.00 149.20,170.00 178.93,170.00 208.67,170.00 238.40,170.00 268.13,170.00 297.87,170.00 327.60,170.00 357.33,170.00 387.07,170.00 416.80,170.00 446.53,170.00 476.27,84.00 506.00,170.00 535.73,170.00 565.47,170.00 595.20,170.00 624.93,170.00 654.67,170.00 684.40,170.00 714.13,170.00 743.87,157.10 773.60,170.00 803.33,170.00 833.07,170.00 862.80,170.00 892.53,170.00 922.27,170.00 952.00,109.80" pathLength="100" fill="none" stroke="#ffedc0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 120"/>
-<circle cx="60.00" cy="170.00" r="3" fill="#c1abff"><title>11/09: 0</title></circle>
-<text x="45.0" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/09</text>
-<circle cx="89.73" cy="170.00" r="3" fill="#c1abff"><title>11/10: 0</title></circle>
-<circle cx="119.47" cy="170.00" r="3" fill="#c1abff"><title>11/11: 0</title></circle>
-<circle cx="149.20" cy="170.00" r="3" fill="#c1abff"><title>11/12: 0</title></circle>
-<circle cx="178.93" cy="170.00" r="3" fill="#c1abff"><title>11/13: 0</title></circle>
-<circle cx="208.67" cy="170.00" r="3" fill="#c1abff"><title>11/14: 0</title></circle>
-<text x="193.66666666666666" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/14</text>
-<circle cx="238.40" cy="170.00" r="3" fill="#c1abff"><title>11/15: 0</title></circle>
-<circle cx="268.13" cy="170.00" r="3" fill="#c1abff"><title>11/16: 0</title></circle>
-<circle cx="297.87" cy="170.00" r="3" fill="#c1abff"><title>11/17: 0</title></circle>
-<circle cx="327.60" cy="170.00" r="3" fill="#c1abff"><title>11/18: 0</title></circle>
-<circle cx="357.33" cy="170.00" r="3" fill="#c1abff"><title>11/19: 0</title></circle>
-<text x="342.3333333333333" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/19</text>
-<circle cx="387.07" cy="170.00" r="3" fill="#c1abff"><title>11/20: 0</title></circle>
-<circle cx="416.80" cy="170.00" r="3" fill="#c1abff"><title>11/21: 0</title></circle>
-<circle cx="446.53" cy="170.00" r="3" fill="#c1abff"><title>11/22: 0</title></circle>
-<circle cx="476.27" cy="84.00" r="3" fill="#c1abff"><title>11/23: 20</title></circle>
-<circle cx="506.00" cy="170.00" r="3" fill="#c1abff"><title>11/24: 0</title></circle>
-<text x="491.0" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/24</text>
-<circle cx="535.73" cy="170.00" r="3" fill="#c1abff"><title>11/25: 0</title></circle>
-<circle cx="565.47" cy="170.00" r="3" fill="#c1abff"><title>11/26: 0</title></circle>
-<circle cx="595.20" cy="170.00" r="3" fill="#c1abff"><title>11/27: 0</title></circle>
-<circle cx="624.93" cy="170.00" r="3" fill="#c1abff"><title>11/28: 0</title></circle>
-<circle cx="654.67" cy="170.00" r="3" fill="#c1abff"><title>11/29: 0</title></circle>
-<text x="639.6666666666666" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/29</text>
-<circle cx="684.40" cy="170.00" r="3" fill="#c1abff"><title>11/30: 0</title></circle>
-<circle cx="714.13" cy="170.00" r="3" fill="#c1abff"><title>12/01: 0</title></circle>
-<circle cx="743.87" cy="157.10" r="3" fill="#c1abff"><title>12/02: 3</title></circle>
-<circle cx="773.60" cy="170.00" r="3" fill="#c1abff"><title>12/03: 0</title></circle>
-<circle cx="803.33" cy="170.00" r="3" fill="#c1abff"><title>12/04: 0</title></circle>
-<text x="788.3333333333334" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">12/04</text>
-<circle cx="833.07" cy="170.00" r="3" fill="#c1abff"><title>12/05: 0</title></circle>
-<circle cx="862.80" cy="170.00" r="3" fill="#c1abff"><title>12/06: 0</title></circle>
-<circle cx="892.53" cy="170.00" r="3" fill="#c1abff"><title>12/07: 0</title></circle>
-<circle cx="922.27" cy="170.00" r="3" fill="#c1abff"><title>12/08: 0</title></circle>
-<circle cx="952.00" cy="109.80" r="3" fill="#c1abff"><title>12/09: 14</title></circle>
-<text x="937.0" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">12/09</text>
+<polyline class="trace" points="60.00,170.00 89.73,170.00 119.47,170.00 149.20,170.00 178.93,170.00 208.67,170.00 238.40,170.00 268.13,170.00 297.87,170.00 327.60,170.00 357.33,170.00 387.07,170.00 416.80,170.00 446.53,170.00 476.27,84.00 506.00,170.00 535.73,170.00 565.47,170.00 595.20,170.00 624.93,170.00 654.67,170.00 684.40,170.00 714.13,170.00 743.87,157.10 773.60,170.00 803.33,170.00 833.07,170.00 862.80,170.00 892.53,170.00 922.27,170.00 952.00,109.80" pathLength="100" fill="none" stroke="#7e4317" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 120"/>
+<circle cx="60.00" cy="170.00" r="3" fill="#b15e10"><title>11/09: 0</title></circle>
+<text x="45.0" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/09</text>
+<circle cx="89.73" cy="170.00" r="3" fill="#b15e10"><title>11/10: 0</title></circle>
+<circle cx="119.47" cy="170.00" r="3" fill="#b15e10"><title>11/11: 0</title></circle>
+<circle cx="149.20" cy="170.00" r="3" fill="#b15e10"><title>11/12: 0</title></circle>
+<circle cx="178.93" cy="170.00" r="3" fill="#b15e10"><title>11/13: 0</title></circle>
+<circle cx="208.67" cy="170.00" r="3" fill="#b15e10"><title>11/14: 0</title></circle>
+<text x="193.66666666666666" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/14</text>
+<circle cx="238.40" cy="170.00" r="3" fill="#b15e10"><title>11/15: 0</title></circle>
+<circle cx="268.13" cy="170.00" r="3" fill="#b15e10"><title>11/16: 0</title></circle>
+<circle cx="297.87" cy="170.00" r="3" fill="#b15e10"><title>11/17: 0</title></circle>
+<circle cx="327.60" cy="170.00" r="3" fill="#b15e10"><title>11/18: 0</title></circle>
+<circle cx="357.33" cy="170.00" r="3" fill="#b15e10"><title>11/19: 0</title></circle>
+<text x="342.3333333333333" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/19</text>
+<circle cx="387.07" cy="170.00" r="3" fill="#b15e10"><title>11/20: 0</title></circle>
+<circle cx="416.80" cy="170.00" r="3" fill="#b15e10"><title>11/21: 0</title></circle>
+<circle cx="446.53" cy="170.00" r="3" fill="#b15e10"><title>11/22: 0</title></circle>
+<circle cx="476.27" cy="84.00" r="3" fill="#b15e10"><title>11/23: 20</title></circle>
+<circle cx="506.00" cy="170.00" r="3" fill="#b15e10"><title>11/24: 0</title></circle>
+<text x="491.0" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/24</text>
+<circle cx="535.73" cy="170.00" r="3" fill="#b15e10"><title>11/25: 0</title></circle>
+<circle cx="565.47" cy="170.00" r="3" fill="#b15e10"><title>11/26: 0</title></circle>
+<circle cx="595.20" cy="170.00" r="3" fill="#b15e10"><title>11/27: 0</title></circle>
+<circle cx="624.93" cy="170.00" r="3" fill="#b15e10"><title>11/28: 0</title></circle>
+<circle cx="654.67" cy="170.00" r="3" fill="#b15e10"><title>11/29: 0</title></circle>
+<text x="639.6666666666666" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">11/29</text>
+<circle cx="684.40" cy="170.00" r="3" fill="#b15e10"><title>11/30: 0</title></circle>
+<circle cx="714.13" cy="170.00" r="3" fill="#b15e10"><title>12/01: 0</title></circle>
+<circle cx="743.87" cy="157.10" r="3" fill="#b15e10"><title>12/02: 3</title></circle>
+<circle cx="773.60" cy="170.00" r="3" fill="#b15e10"><title>12/03: 0</title></circle>
+<circle cx="803.33" cy="170.00" r="3" fill="#b15e10"><title>12/04: 0</title></circle>
+<text x="788.3333333333334" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">12/04</text>
+<circle cx="833.07" cy="170.00" r="3" fill="#b15e10"><title>12/05: 0</title></circle>
+<circle cx="862.80" cy="170.00" r="3" fill="#b15e10"><title>12/06: 0</title></circle>
+<circle cx="892.53" cy="170.00" r="3" fill="#b15e10"><title>12/07: 0</title></circle>
+<circle cx="922.27" cy="170.00" r="3" fill="#b15e10"><title>12/08: 0</title></circle>
+<circle cx="952.00" cy="109.80" r="3" fill="#b15e10"><title>12/09: 14</title></circle>
+<text x="937.0" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">12/09</text>
 </svg>

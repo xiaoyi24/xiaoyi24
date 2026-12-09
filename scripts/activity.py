@@ -35,7 +35,7 @@ class CalendarParser(HTMLParser):
             self.tooltip = None
 
 
-def label(x, y, value, size=15, color="#d7d4e8", weight=400):
+def label(x, y, value, size=15, color="#584730", weight=400):
     return f'<text x="{x}" y="{y}" fill="{color}" font-family="DejaVu Sans,Arial,sans-serif" font-weight="{weight}" font-size="{size}">{escape(str(value))}</text>'
 
 
@@ -44,14 +44,14 @@ def render(days):
     sunday = start - timedelta(days=(start.weekday()+1) % 7)
     counts = [count for _, _, count in days]
     active = sum(n > 0 for n in counts)
-    palette = ["#373348", "#514872", "#8670aa", "#b799e3", "#e1cdff"]
+    palette = ["#f0e3c4", "#f8d97a", "#edb632", "#ca871d", "#955913"]
     parts = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 336" role="img"><title>GitHub contributions for xiaoyi24</title>',
-             '<rect width="1000" height="336" rx="20" fill="#211e34"/>',
-             label(28,35,"Contribution log",22,"#fff4e9",700),
+             '<rect width="1000" height="336" rx="20" fill="#fffaec"/>',
+             label(28,35,"Contribution log",22,"#392c1b",700),
              label(656,33,f"{start:%b %d, %Y} – {end:%b %d, %Y}",16)]
-    for i,(name,value,color) in enumerate([("Contributions",sum(counts),"#c9b6ff"),("Active days",active,"#9ee8d1"),("Best day",max(counts),"#ffcf80")]):
+    for i,(name,value,color) in enumerate([("Contributions",sum(counts),"#905017"),("Active days",active,"#775c18"),("Best day",max(counts),"#86572c")]):
         x=28+i*318
-        parts += [f'<rect x="{x}" y="54" width="306" height="67" rx="10" fill="#302b44"/>',
+        parts += [f'<rect x="{x}" y="54" width="306" height="67" rx="10" fill="#fff1cd"/>',
                   label(x+15,98,value,33,color,700), label(x+108,94,name,17)]
     last_month = None
     for day, level, count in days:

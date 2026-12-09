@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 244" role="img"><title>GitHub overview and contribution streaks</title>
-<rect x="0" y="0" width="990" height="244" rx="18" fill="#211e30"/>
-<text x="26" y="41" fill="#fff4ed" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="26">GitHub at a glance</text>
-<text x="26" y="70" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15">@xiaoyi24   /   Joined Mar 2026</text>
-<rect x="29" y="100" width="8" height="8" rx="2" fill="#c1abff"/>
-<text x="48" y="112" fill="#d7d4e8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="17">Public repos</text>
-<text x="295" y="112" fill="#c1abff" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="20">4</text>
-<rect x="29" y="136" width="8" height="8" rx="2" fill="#93e8cf"/>
-<text x="48" y="148" fill="#d7d4e8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="17">Stars received</text>
-<text x="295" y="148" fill="#93e8cf" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="20">3</text>
-<rect x="29" y="172" width="8" height="8" rx="2" fill="#ffd08b"/>
-<text x="48" y="184" fill="#d7d4e8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="17">Public PRs opened</text>
-<text x="295" y="184" fill="#ffd08b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="20">1</text>
-<rect x="29" y="208" width="8" height="8" rx="2" fill="#ffabc6"/>
-<text x="48" y="220" fill="#d7d4e8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="17">Public issues opened</text>
-<text x="295" y="220" fill="#ffabc6" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="20">0</text>
-<rect x="385" y="18" width="585" height="206" rx="14" fill="#292638"/>
-<text x="407" y="50" fill="#fff4ed" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="21">Contribution streaks</text>
-<text x="407" y="76" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15">365 days through Dec 09, 2026</text>
-<text x="410" y="146" fill="#93e8cf" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="44">1</text>
-<text x="410" y="179" fill="#d7d4e8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="16">Current streak</text>
-<text x="410" y="201" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">days</text>
-<text x="593" y="146" fill="#ffd08b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="44">3</text>
-<text x="593" y="179" fill="#d7d4e8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="16">Longest streak</text>
-<text x="593" y="201" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">days</text>
-<text x="776" y="146" fill="#c1abff" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="44">82</text>
-<text x="776" y="179" fill="#d7d4e8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="16">Indexed commits</text>
-<text x="776" y="201" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">public, unique SHAs</text>
+<rect x="0" y="0" width="990" height="244" rx="18" fill="#fffaec"/>
+<text x="26" y="41" fill="#392c1b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="26">GitHub at a glance</text>
+<text x="26" y="70" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15">@xiaoyi24   /   Joined Mar 2026</text>
+<rect x="29" y="100" width="8" height="8" rx="2" fill="#b15e10"/>
+<text x="48" y="112" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="17">Public repos</text>
+<text x="295" y="112" fill="#b15e10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="20">4</text>
+<rect x="29" y="136" width="8" height="8" rx="2" fill="#966317"/>
+<text x="48" y="148" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="17">Stars received</text>
+<text x="295" y="148" fill="#966317" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="20">3</text>
+<rect x="29" y="172" width="8" height="8" rx="2" fill="#89522c"/>
+<text x="48" y="184" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="17">Public PRs opened</text>
+<text x="295" y="184" fill="#89522c" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="20">1</text>
+<rect x="29" y="208" width="8" height="8" rx="2" fill="#b34f4a"/>
+<text x="48" y="220" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="17">Public issues opened</text>
+<text x="295" y="220" fill="#b34f4a" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="20">0</text>
+<rect x="385" y="18" width="585" height="206" rx="14" fill="#fff1cd"/>
+<text x="407" y="50" fill="#392c1b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="21">Contribution streaks</text>
+<text x="407" y="76" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15">365 days through Dec 09, 2026</text>
+<text x="410" y="146" fill="#966317" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="44">1</text>
+<text x="410" y="179" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="16">Current streak</text>
+<text x="410" y="201" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">days</text>
+<text x="593" y="146" fill="#89522c" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="44">3</text>
+<text x="593" y="179" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="16">Longest streak</text>
+<text x="593" y="201" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">days</text>
+<text x="776" y="146" fill="#b15e10" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="44">82</text>
+<text x="776" y="179" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="16">Indexed commits</text>
+<text x="776" y="201" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">public, unique SHAs</text>
 </svg>

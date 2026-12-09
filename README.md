@@ -69,7 +69,7 @@ My illustrated [MicroDuck](https://pollen-robotics.com/microduck/) visits each d
 <summary>GitHub statistics and contribution history</summary>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,rust,ts,git,github&amp;theme=dark" width="260" alt="Python, Rust, TypeScript, Git and GitHub">
+  <img src="https://skillicons.dev/icons?i=python,rust,ts,git,github&amp;theme=light" width="260" alt="Python, Rust, TypeScript, Git and GitHub">
 </p>
 
 ![GitHub overview, public PRs and issues, and current and longest contribution streaks](./assets/profile-stats.svg)

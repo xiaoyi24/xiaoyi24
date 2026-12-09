@@ -40,7 +40,7 @@ def robot(stride: float = 0) -> str:
 def walk_svg(days: list[tuple[date, int, int]], *, animated: bool = True) -> str:
     start, end = days[0][0], days[-1][0]
     sunday = start - timedelta(days=(start.weekday() + 1) % 7)
-    palette = ["#233b49", "#30566c", "#367f91", "#5daab2", "#a3e8dc"]
+    palette = ["#f0e3c4", "#f8d97a", "#edb632", "#ca871d", "#955913"]
     cells, months, stops = [], [], []
     for day, level, count in days:
         x = 46 + ((day - sunday).days // 7) * 17
@@ -73,7 +73,7 @@ def walk_svg(days: list[tuple[date, int, int]], *, animated: bool = True) -> str
 <title>MicroDuck visits {len(stops)} active days on Yi Xiao’s contribution calendar</title>
 <desc>Each square is a day. The robot pauses on days with contributions in chronological order.</desc>
 <style>
-text{{font-family:Arial,sans-serif;fill:#edf7ee}}.small{{font:13px monospace;fill:#aec7cb}}
+text{{font-family:Arial,sans-serif;fill:#372919}}.small{{font:13px monospace;fill:#6d5534}}
 .walker{{transform:translate({first_x}px,{first_y}px)}}
 {keyframes}
 @keyframes step{{from{{transform:rotate(-13deg)}}to{{transform:rotate(13deg)}}}}
@@ -82,15 +82,15 @@ text{{font-family:Arial,sans-serif;fill:#edf7ee}}.small{{font:13px monospace;fil
 .back-leg{{animation:step .32s ease-in-out infinite alternate-reverse}}}}
 </style>
 <defs><g id="robot">{robot()}</g></defs>
-<rect width="990" height="317" rx="18" fill="#152a36"/>
-<rect x="23" y="16" width="82" height="88" rx="16" fill="#203e4c"/>
+<rect width="990" height="317" rx="18" fill="#fff8e4"/>
+<rect x="23" y="16" width="82" height="88" rx="16" fill="#ffe49c"/>
 <svg x="25" y="17" width="80" height="86" viewBox="9 0 84 104"><use href="#robot"/></svg>
-<text x="124" y="44" class="small" style="fill:#ffc485">MICRODUCK  /  GITHUB PLAYGROUND</text>
+<text x="124" y="44" class="small" style="fill:#80511a">MICRODUCK  /  GITHUB PLAYGROUND</text>
 <text x="122" y="82" font-size="34" font-weight="bold">Contribution walk</text>
-<text x="951" y="54" text-anchor="end" font-size="21" fill="#9fe2d6">{len(stops)} active days</text>
+<text x="951" y="54" text-anchor="end" font-size="21" fill="#7c490f">{len(stops)} active days</text>
 <text x="951" y="80" text-anchor="end" class="small">{start:%b %d, %Y} – {end:%b %d, %Y}</text>
 {"".join(months)}{"".join(cells)}
-<g class="walker"><ellipse rx="10" ry="4" fill="#0b1a24" opacity=".7"/>
+<g class="walker"><ellipse rx="10" ry="4" fill="#8d6b35" opacity=".7"/>
 <g transform="translate(-26,-52) scale(.52)"><use href="#robot"/></g></g>
 <text x="46" y="299" class="small">One square per day · Brighter tiles mark more contributions</text>
 </svg>
