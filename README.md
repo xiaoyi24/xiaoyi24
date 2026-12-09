@@ -5,7 +5,7 @@ I'm **Yi Xiao**, a computer science undergraduate at Sun Yat-sen University work
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://arxiv.org/abs/2605.03353"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/skcc-feature.png"><img src="./assets/skcc-feature.gif" alt="SkCC · Published at the AgentSkills ’26 Workshop"></picture></a><br><strong>58% relative gain in Claude Code pass@1 on SkillsBench.</strong> In our paired evaluation, Claude Code passed 21.1% of tasks with the original skills and 33.3% with SkCC-compiled skills. I contributed to the implementation and evaluation.<br><a href="https://arxiv.org/abs/2605.03353">Read the paper</a> · <a href="https://github.com/Nexa-Language/Skill-Compiler">Code</a></td>
-<td width="50%" valign="top"><a name="kernel-research"></a><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/kernel-feature.png"><img src="./assets/kernel-feature.gif" alt="Kernel generation · Current research"></picture><br>I study how an agent chooses its next edit after checking a kernel’s output and measuring its runtime on hardware.<br><em>Experiment write-up to follow.</em>
+<td width="50%" valign="top"><a name="kernel-research"></a><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/kernel-feature.png"><img src="./assets/kernel-feature.gif" alt="Kernel generation · Current research"></picture><br>I study how an agent chooses its next edit after checking a kernel’s output and measuring its runtime on hardware.<br><a href="#kernel-generation">My research question ↓</a>
 </td>
 </tr>
 </table>
@@ -34,6 +34,16 @@ AgentSkills '26 Workshop at ACM CAIS 2026 · [Code](https://github.com/Nexa-Lang
 
 **CAPER: SLO-Driven Cross-Layer GPU Resource Arbitration across Application Frameworks**<br>
 **Third author** · Under review
+
+## Kernel generation
+
+A compiler can optimize a given program, and a scheduler can decide when and where it runs. I’m interested in giving an agent one more choice: **which kernel implementation to try next**.
+
+![A person defines reference outputs and a performance target. The agent rewrites the kernel, compiles it, checks numerical correctness, and uses measured runtime to guide the next edit.](./assets/kernel-feedback-loop.png)
+
+I would compare each correct candidate with a baseline on the same hardware and inputs. The question is what the agent can learn from a slower run: does it have enough evidence to choose a better edit?
+
+*Experiment write-up to follow.*
 
 ## Selected projects
 
