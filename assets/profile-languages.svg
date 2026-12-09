@@ -14,27 +14,27 @@
 <rect x="330" y="12" width="310" height="244" rx="14" fill="#fff1cd"/>
 <text x="346" y="43" fill="#392c1b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="19">Languages by commit</text>
 <circle cx="413" cy="137" r="49" fill="none" stroke="#e3cd99" stroke-width="14"/>
-<circle cx="413" cy="137" r="49" fill="none" stroke="#89522c" stroke-width="14" stroke-dasharray="101.3738 206.5022" stroke-dashoffset="0.0000" transform="rotate(-90 413 137)"><title>TSQL: 27</title></circle>
+<circle cx="413" cy="137" r="49" fill="none" stroke="#89522c" stroke-width="14" stroke-dasharray="91.3478 216.5282" stroke-dashoffset="0.0000" transform="rotate(-90 413 137)"><title>TSQL: 27</title></circle>
 <rect x="480" y="85" width="8" height="8" rx="2" fill="#89522c"/>
 <text x="494" y="94" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="14">TSQL · 27</text>
-<circle cx="413" cy="137" r="49" fill="none" stroke="#b34f4a" stroke-width="14" stroke-dasharray="82.6009 225.2752" stroke-dashoffset="-101.3738" transform="rotate(-90 413 137)"><title>TypeScript: 22</title></circle>
-<rect x="480" y="109" width="8" height="8" rx="2" fill="#b34f4a"/>
-<text x="494" y="118" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="14">TypeScript · 22</text>
-<circle cx="413" cy="137" r="49" fill="none" stroke="#b15e10" stroke-width="14" stroke-dasharray="63.8280 244.0481" stroke-dashoffset="-183.9747" transform="rotate(-90 413 137)"><title>Python: 17</title></circle>
-<rect x="480" y="133" width="8" height="8" rx="2" fill="#b15e10"/>
-<text x="494" y="142" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="14">Python · 17</text>
-<circle cx="413" cy="137" r="49" fill="none" stroke="#966317" stroke-width="14" stroke-dasharray="60.0734 247.8027" stroke-dashoffset="-247.8027" transform="rotate(-90 413 137)"><title>Rust: 16</title></circle>
+<circle cx="413" cy="137" r="49" fill="none" stroke="#b15e10" stroke-width="14" stroke-dasharray="87.9646 219.9115" stroke-dashoffset="-91.3478" transform="rotate(-90 413 137)"><title>Python: 26</title></circle>
+<rect x="480" y="109" width="8" height="8" rx="2" fill="#b15e10"/>
+<text x="494" y="118" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="14">Python · 26</text>
+<circle cx="413" cy="137" r="49" fill="none" stroke="#b34f4a" stroke-width="14" stroke-dasharray="74.4316 233.4445" stroke-dashoffset="-179.3124" transform="rotate(-90 413 137)"><title>TypeScript: 22</title></circle>
+<rect x="480" y="133" width="8" height="8" rx="2" fill="#b34f4a"/>
+<text x="494" y="142" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="14">TypeScript · 22</text>
+<circle cx="413" cy="137" r="49" fill="none" stroke="#966317" stroke-width="14" stroke-dasharray="54.1321 253.7440" stroke-dashoffset="-253.7440" transform="rotate(-90 413 137)"><title>Rust: 16</title></circle>
 <rect x="480" y="157" width="8" height="8" rx="2" fill="#966317"/>
 <text x="494" y="166" fill="#584730" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="14">Rust · 16</text>
-<text x="413" y="145" text-anchor="middle" fill="#392c1b" font-family="sans-serif" font-size="26" font-weight="bold">82</text>
+<text x="413" y="145" text-anchor="middle" fill="#392c1b" font-family="sans-serif" font-size="26" font-weight="bold">91</text>
 <text x="346" y="231" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Indexed commits · repo primary language</text>
 <rect x="650" y="12" width="330" height="244" rx="14" fill="#fff1cd"/>
 <text x="666" y="43" fill="#392c1b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="19">Commit hours</text>
 <text x="666" y="67" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="14">UTC+8 · author timestamps</text>
 <rect x="673" y="184.0" width="9" height="0.0" rx="2" fill="#966317"><title>00:00 · 0 commits</title></rect>
 <text x="671" y="204" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="12">00</text>
-<rect x="685" y="161.33333333333334" width="9" height="22.666666666666668" rx="2" fill="#966317"><title>01:00 · 2 commits</title></rect>
-<rect x="697" y="138.66666666666666" width="9" height="45.333333333333336" rx="2" fill="#966317"><title>02:00 · 4 commits</title></rect>
+<rect x="685" y="170.4" width="9" height="13.6" rx="2" fill="#966317"><title>01:00 · 2 commits</title></rect>
+<rect x="697" y="156.8" width="9" height="27.2" rx="2" fill="#966317"><title>02:00 · 4 commits</title></rect>
 <rect x="709" y="184.0" width="9" height="0.0" rx="2" fill="#966317"><title>03:00 · 0 commits</title></rect>
 <rect x="721" y="184.0" width="9" height="0.0" rx="2" fill="#966317"><title>04:00 · 0 commits</title></rect>
 <rect x="733" y="184.0" width="9" height="0.0" rx="2" fill="#966317"><title>05:00 · 0 commits</title></rect>
@@ -42,24 +42,24 @@
 <text x="743" y="204" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="12">06</text>
 <rect x="757" y="184.0" width="9" height="0.0" rx="2" fill="#966317"><title>07:00 · 0 commits</title></rect>
 <rect x="769" y="184.0" width="9" height="0.0" rx="2" fill="#966317"><title>08:00 · 0 commits</title></rect>
-<rect x="781" y="161.33333333333334" width="9" height="22.666666666666668" rx="2" fill="#966317"><title>09:00 · 2 commits</title></rect>
-<rect x="793" y="116.0" width="9" height="68.0" rx="2" fill="#966317"><title>10:00 · 6 commits</title></rect>
-<rect x="805" y="82.0" width="9" height="102.0" rx="2" fill="#966317"><title>11:00 · 9 commits</title></rect>
-<rect x="817" y="82.0" width="9" height="102.0" rx="2" fill="#966317"><title>12:00 · 9 commits</title></rect>
+<rect x="781" y="170.4" width="9" height="13.6" rx="2" fill="#966317"><title>09:00 · 2 commits</title></rect>
+<rect x="793" y="143.2" width="9" height="40.8" rx="2" fill="#966317"><title>10:00 · 6 commits</title></rect>
+<rect x="805" y="122.8" width="9" height="61.2" rx="2" fill="#966317"><title>11:00 · 9 commits</title></rect>
+<rect x="817" y="122.8" width="9" height="61.2" rx="2" fill="#966317"><title>12:00 · 9 commits</title></rect>
 <text x="815" y="204" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="12">12</text>
-<rect x="829" y="127.33333333333334" width="9" height="56.666666666666664" rx="2" fill="#966317"><title>13:00 · 5 commits</title></rect>
-<rect x="841" y="93.33333333333333" width="9" height="90.66666666666667" rx="2" fill="#966317"><title>14:00 · 8 commits</title></rect>
-<rect x="853" y="93.33333333333333" width="9" height="90.66666666666667" rx="2" fill="#966317"><title>15:00 · 8 commits</title></rect>
-<rect x="865" y="150.0" width="9" height="34.0" rx="2" fill="#966317"><title>16:00 · 3 commits</title></rect>
-<rect x="877" y="161.33333333333334" width="9" height="22.666666666666668" rx="2" fill="#966317"><title>17:00 · 2 commits</title></rect>
-<rect x="889" y="161.33333333333334" width="9" height="22.666666666666668" rx="2" fill="#966317"><title>18:00 · 2 commits</title></rect>
+<rect x="829" y="150.0" width="9" height="34.0" rx="2" fill="#966317"><title>13:00 · 5 commits</title></rect>
+<rect x="841" y="116.0" width="9" height="68.0" rx="2" fill="#966317"><title>14:00 · 10 commits</title></rect>
+<rect x="853" y="82.0" width="9" height="102.0" rx="2" fill="#966317"><title>15:00 · 15 commits</title></rect>
+<rect x="865" y="163.6" width="9" height="20.4" rx="2" fill="#966317"><title>16:00 · 3 commits</title></rect>
+<rect x="877" y="170.4" width="9" height="13.6" rx="2" fill="#966317"><title>17:00 · 2 commits</title></rect>
+<rect x="889" y="170.4" width="9" height="13.6" rx="2" fill="#966317"><title>18:00 · 2 commits</title></rect>
 <text x="887" y="204" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="12">18</text>
-<rect x="901" y="127.33333333333334" width="9" height="56.666666666666664" rx="2" fill="#966317"><title>19:00 · 5 commits</title></rect>
-<rect x="913" y="127.33333333333334" width="9" height="56.666666666666664" rx="2" fill="#966317"><title>20:00 · 5 commits</title></rect>
-<rect x="925" y="150.0" width="9" height="34.0" rx="2" fill="#966317"><title>21:00 · 3 commits</title></rect>
-<rect x="937" y="104.66666666666667" width="9" height="79.33333333333333" rx="2" fill="#966317"><title>22:00 · 7 commits</title></rect>
-<rect x="949" y="161.33333333333334" width="9" height="22.666666666666668" rx="2" fill="#966317"><title>23:00 · 2 commits</title></rect>
+<rect x="901" y="150.0" width="9" height="34.0" rx="2" fill="#966317"><title>19:00 · 5 commits</title></rect>
+<rect x="913" y="150.0" width="9" height="34.0" rx="2" fill="#966317"><title>20:00 · 5 commits</title></rect>
+<rect x="925" y="163.6" width="9" height="20.4" rx="2" fill="#966317"><title>21:00 · 3 commits</title></rect>
+<rect x="937" y="136.4" width="9" height="47.6" rx="2" fill="#966317"><title>22:00 · 7 commits</title></rect>
+<rect x="949" y="170.4" width="9" height="13.6" rx="2" fill="#966317"><title>23:00 · 2 commits</title></rect>
 <text x="947" y="204" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="12">23</text>
 <rect x="673" y="184" width="286" height="1" rx="0" fill="#b69462"/>
-<text x="666" y="231" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">82 indexed commits · peak count: 9</text>
+<text x="666" y="231" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">91 indexed commits · peak count: 15</text>
 </svg>

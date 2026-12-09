@@ -8,8 +8,8 @@
 <text x="22" y="131.0" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">13</text>
 <rect x="60" y="84.0" width="892" height="1" rx="0" fill="#deceae"/>
 <text x="22" y="88.0" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">26</text>
-<polygon points="60,170 60.00,170.00 134.33,170.00 208.67,170.00 283.00,166.69 357.33,103.85 431.67,84.00 506.00,140.23 580.33,143.54 654.67,170.00 729.00,166.69 803.33,163.38 877.67,93.92 952.00,113.77 952,170" fill="#966317" opacity=".18"/>
-<polyline points="60.00,170.00 134.33,170.00 208.67,170.00 283.00,166.69 357.33,103.85 431.67,84.00 506.00,140.23 580.33,143.54 654.67,170.00 729.00,166.69 803.33,163.38 877.67,93.92 952.00,113.77" fill="none" stroke="#966317" stroke-width="3" stroke-linejoin="round"/>
+<polygon points="60,170 60.00,170.00 134.33,170.00 208.67,170.00 283.00,166.69 357.33,103.85 431.67,84.00 506.00,140.23 580.33,143.54 654.67,170.00 729.00,166.69 803.33,163.38 877.67,93.92 952.00,84.00 952,170" fill="#966317" opacity=".18"/>
+<polyline points="60.00,170.00 134.33,170.00 208.67,170.00 283.00,166.69 357.33,103.85 431.67,84.00 506.00,140.23 580.33,143.54 654.67,170.00 729.00,166.69 803.33,163.38 877.67,93.92 952.00,84.00" fill="none" stroke="#966317" stroke-width="3" stroke-linejoin="round"/>
 <circle cx="60.00" cy="170.00" r="3" fill="#966317"><title>Dec 25: 0</title></circle>
 <text x="45.0" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Dec 25</text>
 <circle cx="134.33" cy="170.00" r="3" fill="#966317"><title>Jan 26: 0</title></circle>
@@ -34,6 +34,6 @@
 <text x="788.3333333333334" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Oct 26</text>
 <circle cx="877.67" cy="93.92" r="3" fill="#966317"><title>Nov 26: 23</title></circle>
 <text x="862.6666666666666" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Nov 26</text>
-<circle cx="952.00" cy="113.77" r="3" fill="#966317"><title>Dec 26: 17</title></circle>
+<circle cx="952.00" cy="84.00" r="3" fill="#966317"><title>Dec 26: 26</title></circle>
 <text x="937.0" y="195" fill="#68553b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Dec 26</text>
 </svg>
