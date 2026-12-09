@@ -43,9 +43,28 @@ AgentSkills '26 Workshop at ACM CAIS 2026 · [Code](https://github.com/Nexa-Lang
 | 📐 2026 Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling | Honorable Mention |
 | 📊 China Undergraduate Mathematical Contest in Modeling | Provincial third prize |
 
-## GitHub activity
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,rust,ts,git,github&amp;theme=dark" width="260" alt="Python, Rust, TypeScript, Git and GitHub">
+</p>
 
-[![Public contribution calendar for xiaoyi24, with totals, active days, and peak daily contributions. Updated weekly.](./assets/activity.svg)](https://github.com/xiaoyi24?tab=overview#js-contribution-activity)
+## GitHub playground
+
+![GitHub overview, public PRs and issues, and current and longest contribution streaks](./assets/profile-stats.svg)
+
+![Monthly contribution totals from my public GitHub calendar](./assets/profile-year.svg)
+
+![Languages by owned repository, languages by indexed commit, and commit times in UTC+8](./assets/profile-languages.svg)
+
+![Daily contributions over the past 31 days](./assets/profile-month.svg)
+
+<details>
+<summary>Contribution calendar and data notes</summary>
+
+[![Public contribution calendar for xiaoyi24](./assets/activity.svg)](https://github.com/xiaoyi24?tab=overview#js-contribution-activity)
+
+Updated weekly. Contributions and streaks use the public profile calendar. The current streak ends on the last displayed day. Stars count across my public repositories. PRs and issues count public items I opened. Commit charts use unique SHAs from GitHub’s public commit search over the displayed 365-day period. Language is the repository’s primary language; hours use the author timestamp in UTC+8.
+
+</details>
 
 ## MicroDuck at YatCC
 

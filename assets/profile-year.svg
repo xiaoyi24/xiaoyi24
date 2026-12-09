@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 990 218" role="img"><title>Contributions by month</title>
+<rect x="0" y="0" width="990" height="218" rx="18" fill="#211e30"/>
+<text x="24" y="34" fill="#fff4ed" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="23">Contributions by month</text>
+<text x="24" y="59" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="15">Public profile calendar · Dec 10, 2025 – Dec 09, 2026 · edge months may be partial</text>
+<rect x="60" y="170.0" width="892" height="1" rx="0" fill="#514a61"/>
+<text x="22" y="174.0" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">0</text>
+<rect x="60" y="127.0" width="892" height="1" rx="0" fill="#514a61"/>
+<text x="22" y="131.0" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">13</text>
+<rect x="60" y="84.0" width="892" height="1" rx="0" fill="#514a61"/>
+<text x="22" y="88.0" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">26</text>
+<polygon points="60,170 60.00,170.00 134.33,170.00 208.67,170.00 283.00,166.69 357.33,103.85 431.67,84.00 506.00,140.23 580.33,143.54 654.67,170.00 729.00,166.69 803.33,163.38 877.67,93.92 952.00,130.31 952,170" fill="#93e8cf" opacity=".18"/>
+<polyline points="60.00,170.00 134.33,170.00 208.67,170.00 283.00,166.69 357.33,103.85 431.67,84.00 506.00,140.23 580.33,143.54 654.67,170.00 729.00,166.69 803.33,163.38 877.67,93.92 952.00,130.31" fill="none" stroke="#93e8cf" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="60.00" cy="170.00" r="3" fill="#93e8cf"><title>Dec 25: 0</title></circle>
+<text x="45.0" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Dec 25</text>
+<circle cx="134.33" cy="170.00" r="3" fill="#93e8cf"><title>Jan 26: 0</title></circle>
+<text x="119.33333333333331" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Jan 26</text>
+<circle cx="208.67" cy="170.00" r="3" fill="#93e8cf"><title>Feb 26: 0</title></circle>
+<text x="193.66666666666666" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Feb 26</text>
+<circle cx="283.00" cy="166.69" r="3" fill="#93e8cf"><title>Mar 26: 1</title></circle>
+<text x="268.0" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Mar 26</text>
+<circle cx="357.33" cy="103.85" r="3" fill="#93e8cf"><title>Apr 26: 20</title></circle>
+<text x="342.3333333333333" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Apr 26</text>
+<circle cx="431.67" cy="84.00" r="3" fill="#93e8cf"><title>May 26: 26</title></circle>
+<text x="416.6666666666667" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">May 26</text>
+<circle cx="506.00" cy="140.23" r="3" fill="#93e8cf"><title>Jun 26: 9</title></circle>
+<text x="491.0" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Jun 26</text>
+<circle cx="580.33" cy="143.54" r="3" fill="#93e8cf"><title>Jul 26: 8</title></circle>
+<text x="565.3333333333334" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Jul 26</text>
+<circle cx="654.67" cy="170.00" r="3" fill="#93e8cf"><title>Aug 26: 0</title></circle>
+<text x="639.6666666666666" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Aug 26</text>
+<circle cx="729.00" cy="166.69" r="3" fill="#93e8cf"><title>Sep 26: 1</title></circle>
+<text x="714.0" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Sep 26</text>
+<circle cx="803.33" cy="163.38" r="3" fill="#93e8cf"><title>Oct 26: 2</title></circle>
+<text x="788.3333333333334" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Oct 26</text>
+<circle cx="877.67" cy="93.92" r="3" fill="#93e8cf"><title>Nov 26: 23</title></circle>
+<text x="862.6666666666666" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Nov 26</text>
+<circle cx="952.00" cy="130.31" r="3" fill="#93e8cf"><title>Dec 26: 12</title></circle>
+<text x="937.0" y="195" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">Dec 26</text>
+</svg>

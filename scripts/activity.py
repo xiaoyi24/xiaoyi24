@@ -69,7 +69,7 @@ def render(days):
     return "\n".join(parts) + "\n"
 
 
-if __name__ == "__main__":
+def calendar_days() -> list[tuple[date, int, int]]:
     req = Request("https://github.com/users/xiaoyi24/contributions",headers={"User-Agent":"xiaoyi24-profile-calendar","Accept-Language":"en-US"})
     with urlopen(req, timeout=30) as response:
         html = response.read().decode()
@@ -80,5 +80,10 @@ if __name__ == "__main__":
         raise ValueError("Incomplete GitHub contribution calendar")
     if any(level not in range(5) or (level==0)!=(count==0) for _,level,count in days):
         raise ValueError("GitHub calendar counts disagree with activity levels")
+    return days
+
+
+if __name__ == "__main__":
+    days = calendar_days()
     path = Path(__file__).resolve().parents[1] / "assets" / "activity.svg"
     path.write_text(render(days),encoding="utf-8")
