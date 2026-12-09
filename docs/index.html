@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#201b36"><title>MicroDuck Drift · Owen's lab</title>
+<link rel="icon" href="duck.png"><link rel="stylesheet" href="game.css"><script src="game.js" defer></script>
+</head>
+<body><main>
+<nav><a href="https://github.com/xiaoyi24">← Owen's GitHub</a><span>arcade / MicroDuck</span></nav>
+<header><img src="duck.png" alt="" width="60" height="56"><h1>MicroDuck Drift</h1></header>
+<p class="brief">Slide until you hit a bumper. Pick up both chips, then reach the mint dock.</p>
+<div class="console">
+<div class="strip"><strong id="level"></strong><span id="score"></span></div>
+<div id="board" role="img" aria-label="MicroDuck puzzle board"></div>
+<p id="status" aria-live="polite"></p>
+</div>
+<div class="controls">
+<div class="dpad" aria-label="Movement controls">
+<button data-dir="up" aria-label="Move up">↑</button><button data-dir="left" aria-label="Move left">←</button><button data-dir="down" aria-label="Move down">↓</button><button data-dir="right" aria-label="Move right">→</button></div>
+<div class="actions"><button id="reset">Restart board</button><button id="next" hidden>Next board →</button></div></div>
+<footer>Arrow keys · WASD · Direction buttons</footer>
+</main></body></html>
