@@ -21,7 +21,7 @@ I'm Owen, a computer science undergraduate at Sun Yat-sen University and a membe
 | Area | Project | My work |
 | :--- | :--- | :--- |
 | 🟢 Systems | **Kernel generation and optimization** | I study how an agent chooses its next edit. I first check numerical correctness against a reference, then time the kernel against a baseline on the same hardware and inputs. |
-| 🟠 Robotics | [YatCC-MicroDuck](https://github.com/arcsysu/YatCC-AI/tree/main/public/cases/embodied) | I helped design and build YatCC-OL and YatCC-Embodied. The MicroDuck simulation lets us watch the robot walk and turn, then compare motion policies under the same conditions. |
+| 🟠 Robotics | [YatCC-MicroDuck](https://yatcc-ai.com/cases/embodied/) | I helped design and build YatCC-OL and YatCC-Embodied. The MicroDuck simulation lets us watch the robot walk and turn, then compare motion policies under the same conditions. |
 | 🟣 People | [SkCC](https://github.com/Nexa-Language/Skill-Compiler) | We built a way to write a skill once and use it across agent tools, including Claude Code and Codex. I contributed to the implementation, experiments, and paper. |
 | 🟣 People | [Graph-Skill](https://github.com/ouyangyipeng/Graph-Skill) | Some skills work together and others conflict. We use a graph of those relationships to select skills for a task. I contributed code and ran experiments. |
 
@@ -47,10 +47,10 @@ AgentSkills '26 Workshop at ACM CAIS 2026 · [Code](https://github.com/Nexa-Lang
 
 [![Public contribution calendar for xiaoyi24, with totals, active days, and peak daily contributions. Updated weekly.](./assets/activity.svg)](https://github.com/xiaoyi24?tab=overview#js-contribution-activity)
 
-## MicroDuck arcade
+## MicroDuck at YatCC
 
-[![Play MicroDuck Drift, a three-board sliding puzzle](./assets/drift-cover.png)](https://xiaoyi24.github.io/xiaoyi24/)
-
-Slide MicroDuck from bumper to bumper, pick up both chips, and reach the dock. Use the arrow keys or tap the controls. **[Play MicroDuck Drift ↗](https://xiaoyi24.github.io/xiaoyi24/)**
+Explore MicroDuck’s walking and turning policies in the browser simulation. [Open the YatCC embodied AI workspace ↗](https://yatcc-ai.com/cases/embodied/)
 
 I'm happy to hear from people working on AI agents, code generation, or embodied AI, especially about research collaborations and internships. [Email me](mailto:xiaoy398@mail2.sysu.edu.cn).
+
+Just for fun · [Play MicroDuck Drift](https://xiaoyi24.github.io/xiaoyi24/)
