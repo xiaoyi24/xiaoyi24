@@ -90,3 +90,4 @@ if __name__ == "__main__":
     path = Path(__file__).resolve().parents[1] / "assets" / "activity.svg"
     path.write_text(render(days),encoding="utf-8")
     path.with_name("profile-microduck.svg").write_text(walk_svg(days), encoding="utf-8")
+    path.with_name("profile-microduck-still.svg").write_text(walk_svg(days, animated=False), encoding="utf-8")

@@ -55,7 +55,7 @@ Third author · Under review
 
 ## GitHub playground
 
-![MicroDuck walking across my GitHub contribution calendar. The robot pauses on each active date.](./assets/profile-microduck.svg)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/profile-microduck-still.svg"><img src="./assets/profile-microduck.svg" alt="MicroDuck walking across my GitHub contribution calendar. The robot pauses on each active date."></picture>
 
 My illustrated [MicroDuck](https://pollen-robotics.com/microduck/) visits each day I contributed, from oldest to newest. The calendar and route refresh together every week.
 

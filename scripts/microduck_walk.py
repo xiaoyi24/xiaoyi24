@@ -37,7 +37,7 @@ def robot(stride: float = 0) -> str:
     """.strip()
 
 
-def walk_svg(days: list[tuple[date, int, int]]) -> str:
+def walk_svg(days: list[tuple[date, int, int]], *, animated: bool = True) -> str:
     start, end = days[0][0], days[-1][0]
     sunday = start - timedelta(days=(start.weekday() + 1) % 7)
     palette = ["#233b49", "#30566c", "#367f91", "#5daab2", "#a3e8dc"]
@@ -54,7 +54,7 @@ def walk_svg(days: list[tuple[date, int, int]]) -> str:
     first_x, first_y = positions[0]
     keyframes = ""
     seconds = 0.0
-    if len(positions) > 1:
+    if animated and len(positions) > 1:
         # Stop on active dates in chronological order. Inactive cells are only crossed in transit.
         frames = [(0.0, first_x, first_y)]
         for x, y in positions:
@@ -77,7 +77,7 @@ text{{font-family:Arial,sans-serif;fill:#edf7ee}}.small{{font:13px monospace;fil
 .walker{{transform:translate({first_x}px,{first_y}px)}}
 {keyframes}
 @keyframes step{{from{{transform:rotate(-13deg)}}to{{transform:rotate(13deg)}}}}
-@media(prefers-reduced-motion:no-preference){{{move}
+@media {"(prefers-reduced-motion:no-preference)" if animated else "not all"}{{{move}
 .front-leg{{animation:step .32s ease-in-out infinite alternate}}
 .back-leg{{animation:step .32s ease-in-out infinite alternate-reverse}}}}
 </style>
