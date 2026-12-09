@@ -4,9 +4,11 @@
 
 我看好 Agent 的递归自我改进（RSI）。不过，真要动手做，我更想知道一件事：Agent 凭什么判断自己这一次做得更好？我沿着这个问题试了三个方向。面向人，可以看它有没有省下重复劳动；放到机器人上，可以观察动作；用在计算机系统里，一次修改值不值得留下，可以直接上机测。
 
-### 人 · [Skill Compiler](https://github.com/Nexa-Language/Skill-Compiler)
+### 人 · [SkCC](https://github.com/Nexa-Language/Skill-Compiler) 和 [Graph-Skill](https://github.com/ouyangyipeng/Graph-Skill)
 
-一个人把熟悉的做事方法写成 Skill，换个工具还要重新整理一遍，挺可惜的。我参与做的 SkCC 让同一份 Skill 可以编译到 Claude Code、Codex 等不同平台。我喜欢这个方向，因为人花心思写下来的经验，下次还能接着用。[项目论文 ↗](https://arxiv.org/abs/2605.03353)
+我参与的这两个项目，起点都是人写给 Agent 的 Skill。在 SkCC 里，我们想让人把一套做事方法写一次，换到 Claude Code 或 Codex 也能接着用。[SkCC 论文 ↗](https://arxiv.org/abs/2605.03353)
+
+Graph-Skill 关心的是另一个问题：手头已经有几十个 Skill，这次该用哪几个？有的 Skill 要搭配使用，有的做法互相冲突。我们把这些关系记在图里，让 Agent 按眼前的任务挑出合适的一组。
 
 ### 机器人 · [YatCC-MicroDuck](https://github.com/arcsysu/YatCC-AI/tree/main/public/cases/embodied)
 
