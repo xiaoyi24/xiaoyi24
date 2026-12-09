@@ -1,9 +1,9 @@
-![Yi Xiao, Sun Yat-sen University and arcSYSu Lab. A pixel-art MicroDuck walks between a terminal and a tiled kernel.](./assets/research-lab.gif)
+<picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/research-lab-still.png"><img src="./assets/research-lab.gif" alt="Yi Xiao, Sun Yat-sen University and arcSYSu Lab. A pixel-art MicroDuck walks between a terminal and a tiled kernel."></picture>
 
 <table>
 <tr>
-<td width="50%" valign="top"><a href="https://arxiv.org/abs/2605.03353"><img src="./assets/skcc-feature.png" alt="SkCC · Published at the AgentSkills ’26 Workshop"></a><br>Write a skill once and run it across agent frameworks. I worked on the implementation, experiments, and paper.<br><a href="https://arxiv.org/abs/2605.03353">Read the paper</a> · <a href="https://github.com/Nexa-Language/Skill-Compiler">Code</a></td>
-<td width="50%" valign="top"><a href="#kernel-research"><img src="./assets/kernel-feature.png" alt="Kernel generation · Current research"></a><br>I study how an agent uses a timing result to decide what to change in the next version of a kernel.<br><a href="#kernel-research">Research notes ↓</a></td>
+<td width="50%" valign="top"><a href="https://arxiv.org/abs/2605.03353"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/skcc-feature.png"><img src="./assets/skcc-feature.gif" alt="SkCC · Published at the AgentSkills ’26 Workshop"></picture></a><br>Write a skill once and run it across agent frameworks. I worked on the implementation, experiments, and paper.<br><a href="https://arxiv.org/abs/2605.03353">Read the paper</a> · <a href="https://github.com/Nexa-Language/Skill-Compiler">Code</a></td>
+<td width="50%" valign="top"><a href="#kernel-research"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/kernel-feature.png"><img src="./assets/kernel-feature.gif" alt="Kernel generation · Current research"></picture></a><br>I study how an agent uses a timing result to decide what to change in the next version of a kernel.<br><a href="#kernel-research">Research notes ↓</a></td>
 </tr>
 </table>
 
@@ -73,6 +73,8 @@ Updated weekly. Contributions and streaks use the public profile calendar. The c
 </details>
 
 ## MicroDuck at YatCC
+
+<a href="https://yatcc-ai.com/cases/embodied/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/microduck-motion.png"><img src="./assets/microduck-motion.gif" alt="An illustrated MicroDuck walks and turns. Open the YatCC embodied AI simulation."></picture></a>
 
 Explore MicroDuck’s walking and turning policies in the browser simulation. [Open the YatCC embodied AI workspace ↗](https://yatcc-ai.com/cases/embodied/)
 

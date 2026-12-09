@@ -114,6 +114,15 @@ def timeline(name, title, subtitle, values, captions, color):
         shapes.extend([rect(x0,y,x1-x0,1,"#514a61"),label(22,y+4,val,13,MUTED)])
     shapes += [f'<polygon points="{x0},{base} {coords} {x1},{base}" fill="{color}" opacity=".18"/>',
                f'<polyline points="{coords}" fill="none" stroke="{color}" stroke-width="3" stroke-linejoin="round"/>']
+    if name == "profile-month":
+        # Keep the measured series visible; a moving highlight follows its actual points.
+        shapes.extend([
+            '<style>@keyframes trace{0%{stroke-dashoffset:12}85%,100%{stroke-dashoffset:-100}}'
+            '.trace{display:none}@media(prefers-reduced-motion:no-preference){'
+            '.trace{display:inline;animation:trace 9s linear infinite}}</style>',
+            f'<polyline class="trace" points="{coords}" pathLength="100" fill="none" '
+            'stroke="#ffedc0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="9 120"/>',
+        ])
     for i,((x,y),n) in enumerate(zip(pts,values)):
         shapes.append(f'<circle cx="{x:.2f}" cy="{y:.2f}" r="3" fill="{color}"><title>{escape(captions[i])}: {n}</title></circle>')
         if len(values)<=13 or i in (0,5,10,15,20,25,30):
