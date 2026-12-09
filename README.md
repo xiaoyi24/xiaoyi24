@@ -21,87 +21,42 @@
   </picture>
 </p>
 
-> **CS Undergrad @ Sun Yat-sen University (`arcSYSu Lab`, Top 15% · 88+ Avg)** — building **agent compilers, topology routers, and hardware-verified GPU kernel agents**.
+> **CS Undergrad @ Sun Yat-sen University (`arcSYSu Lab`)** — building **agent compilers, topology routers, and hardware-verified GPU kernel agents**.
 
 ---
 
-## Flagship Work & Live Systems
+## Flagship Research & Live Systems
 
-<table>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://arxiv.org/abs/2605.03353">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-skcc-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-skcc-light.svg">
-      <img src="./assets/card-skcc-light.svg" width="100%" alt="SkCC — Portable and Secure Skill Compilation">
-    </picture>
-  </a>
-  <br>
-  <strong>+58% Claude Code · +39% Kimi CLI · &lt;10ms Rust · 94.8% Security</strong><br>
-  <a href="https://arxiv.org/abs/2605.03353">Paper</a> · <a href="https://github.com/Nexa-Language/Skill-Compiler">GitHub (25+ ★)</a> · <a href="https://skcc.nexa-lang.com">Site</a>
-</td>
-<td width="50%" valign="top">
-  <a href="mailto:xiaoy398@mail2.sysu.edu.cn">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-kernel-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-kernel-light.svg">
-      <img src="./assets/card-kernel-light.svg" width="100%" alt="Agentic Kernel Rewriting and Program Generation">
-    </picture>
-  </a>
-  <br>
-  <strong>Closed-loop GPU tiling &amp; end-to-end program generation (<code>100% → 200%+</code>)</strong><br>
-  <a href="mailto:xiaoy398@mail2.sysu.edu.cn">Collaborate</a> · <a href="https://personal-website-one-kappa-32.vercel.app">Research Notes</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-  <a href="https://github.com/ouyangyipeng/Graph-Skill">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-graphskill-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-graphskill-light.svg">
-      <img src="./assets/card-graphskill-light.svg" width="100%" alt="GraphSkill and CAPER manuscripts">
-    </picture>
-  </a>
-  <br>
-  <strong>GraphSkill (<code>O(n log n)</code> MWIS routing) &amp; CAPER (GPU SLO arbitration)</strong><br>
-  <a href="https://github.com/ouyangyipeng/Graph-Skill">Code</a> · <a href="https://github.com/ouyangyipeng/Graph-Skill/blob/main/docs/diagrams/graphskill-2.2.drawio">Diagram</a>
-</td>
-<td width="50%" valign="top">
-  <a href="https://yatcc-ai.com/cases/embodied/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/card-yatcc-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="./assets/card-yatcc-light.svg">
-      <img src="./assets/card-yatcc-light.svg" width="100%" alt="YatCC-OL and Embodied AI">
-    </picture>
-  </a>
-  <br>
-  <strong>YatCC-OL &amp; Embodied AI · CCEC 2026 National 2nd Prize</strong><br>
-  <a href="https://yatcc-ai.com/cases/embodied/">Live Demo</a> · <a href="https://yatcc-ai.com/zh/">YatCC</a>
-</td>
-</tr>
-</table>
+<p align="center">
+  <a href="https://arxiv.org/abs/2605.03353"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-skcc-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-skcc-light.svg"><img src="./assets/card-skcc-light.svg" width="49%" alt="SkCC — Portable and Secure Skill Compilation"></picture></a>
+  <a href="mailto:xiaoy398@mail2.sysu.edu.cn"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-kernel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-kernel-light.svg"><img src="./assets/card-kernel-light.svg" width="49%" alt="Agentic Kernel Rewriting and Program Generation"></picture></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/ouyangyipeng/Graph-Skill"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-graphskill-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-graphskill-light.svg"><img src="./assets/card-graphskill-light.svg" width="49%" alt="GraphSkill and CAPER manuscripts"></picture></a>
+  <a href="https://yatcc-ai.com/cases/embodied/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-yatcc-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/card-yatcc-light.svg"><img src="./assets/card-yatcc-light.svg" width="49%" alt="YatCC-OL and Embodied AI"></picture></a>
+</p>
 
 ---
 
-## Papers at a Glance
+## Publications & Open Source
 
-| Paper | Status & Role | Headline Result | Links |
+| Work | Authors / Role | Venue / Status | Live Metrics & Links |
 | :--- | :--- | :--- | :--- |
-| **SkCC** · Cross-Framework Skill Compiler | **Published** · ACM CAIS '26 (2nd Author) | **+58%** Claude Code pass@1 · **+39%** Kimi CLI · **10–46%** token cut · `<10ms` Rust | [arXiv](https://arxiv.org/abs/2605.03353) · [Code](https://github.com/Nexa-Language/Skill-Compiler) · [Site](https://skcc.nexa-lang.com) |
-| **GraphSkill** · Topology Skill Routing | **Manuscript** · 2nd Author | Hybrid graph retrieval + `O(n log n)` **MWIS** zero-conflict pruning | [Code](https://github.com/ouyangyipeng/Graph-Skill) · [Diagram](https://github.com/ouyangyipeng/Graph-Skill/blob/main/docs/diagrams/graphskill-2.2.drawio) |
-| **CAPER** · Cross-Layer GPU Arbitration | **Under Review** · 3rd Author | SLO-driven GPU resource scheduling across AI frameworks | — |
+| **SkCC** · Portable & Secure Skill Compiler | Yipeng Ouyang, **Yi Xiao**, Yuhao Gu, Xianwei Zhang | **Published** · ACM CAIS '26 | ![Stars](https://img.shields.io/github/stars/Nexa-Language/Skill-Compiler?style=flat-square&logo=github&color=0284c7) [arXiv](https://arxiv.org/abs/2605.03353) · [Code](https://github.com/Nexa-Language/Skill-Compiler) · [Site](https://skcc.nexa-lang.com) |
+| **GraphSkill** · Topology Skill Routing | **Second Author** (with Y. Ouyang, Y. Gu, X. Zhang) | **Manuscript** | ![Stars](https://img.shields.io/github/stars/ouyangyipeng/Graph-Skill?style=flat-square&logo=github&color=4f46e5) [Code](https://github.com/ouyangyipeng/Graph-Skill) · [Diagram](https://github.com/ouyangyipeng/Graph-Skill/blob/main/docs/diagrams/graphskill-2.2.drawio) |
+| **CAPER** · Cross-Layer GPU Arbitration | **Third Author** | **Under Review** | SLO-driven GPU resource scheduling across AI frameworks |
+| **YatCC-OL & Embodied** · Compiler & Sim Lab | **Core Designer & Builder** @ arcSYSu Lab | **CCEC 2026** 2nd Prize | [Embodied Demo](https://yatcc-ai.com/cases/embodied/) · [YatCC Portal](https://yatcc-ai.com/zh/) |
+| **AUI & Research Portal** · Agent UI & Web | **Author** (`TypeScript` · `Next.js`) | **Open Source** | [AUI](https://github.com/xiaoyi24/AUI) · [Live Portal](https://personal-website-one-kappa-32.vercel.app) |
 
 ---
 
-## Honors & Open Source
+## Honors & Core Stack
 
 - **CCEC 2026 Teaching Case Competition** — **National Second Prize**, Compilers & Programming Languages (*YatCC Team*)
 - **2026 MCM/ICM** — **Honorable Mention** (*International Second Prize*) · **CUMCM** — Provincial Third Prize
 - **2026 SYSUCPCC** — **Silver Medal**, Sun Yat-sen University Collegiate Programming Contest
 - **Sun Yat-sen University** — **Top 15%** Comprehensive Ranking (`88+` Avg) · Third-Class Scholarship · **2× Outstanding May Fourth Youth**
-
-**Open Source:** [SkCC (`25+ ★`)](https://github.com/Nexa-Language/Skill-Compiler) · [GraphSkill](https://github.com/ouyangyipeng/Graph-Skill) · [YatCC](https://yatcc-ai.com/zh/) · [AUI](https://github.com/xiaoyi24/AUI) · [Research Portal](https://personal-website-one-kappa-32.vercel.app)
 
 <p align="center">
   <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" alt="Rust">
@@ -117,7 +72,22 @@
 
 ---
 
-## Live Contribution Walk
+## Live Runtime & Embodied Demo
+
+<p align="center">
+  <a href="https://yatcc-ai.com/cases/embodied/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/showcase-terminal-dark.svg">
+      <source media="(prefers-color-scheme: light)" srcset="./assets/showcase-terminal-light.svg">
+      <img src="./assets/showcase-terminal-light.svg" width="100%" alt="Live research runtime terminal and YatCC-Embodied MicroDuck simulation">
+    </picture>
+  </a>
+</p>
+
+<details>
+<summary>Contribution Walk &amp; Playground</summary>
+
+<br>
 
 <p align="center">
   <a href="https://github.com/xiaoyi24?tab=overview#js-contribution-activity">
@@ -128,27 +98,6 @@
     </picture>
   </a>
 </p>
-
-<details>
-<summary>Static Telemetry &amp; Detailed GitHub Stats</summary>
-
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/activity-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="./assets/activity-light.svg">
-  <img src="./assets/activity-light.svg" width="100%" alt="Public GitHub contribution telemetry">
-</picture>
-
-<br><br>
-
-![GitHub overview, public PRs and issues, and streaks](./assets/profile-stats.svg)
-
-![Monthly contribution totals](./assets/profile-year.svg)
-
-![Languages and commit times](./assets/profile-languages.svg)
-
-![Daily contributions over the past 31 days](./assets/profile-month.svg)
 
 </details>
 

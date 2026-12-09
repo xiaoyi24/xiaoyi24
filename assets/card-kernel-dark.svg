@@ -7,7 +7,7 @@
     <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite"/>
   </circle>
   <text x="20" y="70" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" text-anchor="start">Agentic Kernel &amp; Program Gen</text>
-  <text x="20" y="91" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="start">Closed-Loop Hardware-Verified Code Evolution</text>
+  <text x="20" y="91" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="500" text-anchor="start">Target Speedup Regimes · Hardware-Verified (In Progress)</text>
   
   <text x="20" y="125" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" text-anchor="start">Compiler</text>
   <rect x="132" y="114" width="210" height="14" rx="7" fill="#212938"/>
@@ -21,12 +21,12 @@
   <text x="354" y="152" fill="#818cf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start">10–30%</text>
   <text x="20" y="179" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="start">Kernel Rewrite</text>
   <rect x="132" y="168" width="210" height="14" rx="7" fill="#212938"/>
-  <rect x="132" y="168" width="132" height="14" rx="7" fill="#38bdf8"/>
-  <rect x="132" y="168" width="26" height="14" rx="7" fill="#ffffff" opacity="0.32"><animate attributeName="x" values="132;238;132" dur="2.90s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.12;0.42;0.12" dur="2.90s" repeatCount="indefinite"/></rect>
+  <rect x="132" y="168" width="134" height="14" rx="7" fill="#38bdf8"/>
+  <rect x="132" y="168" width="38" height="14" rx="7" fill="#ffffff" opacity="0.38"><animate attributeName="x" values="132;228;132" dur="2.50s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.55;0.15" dur="2.50s" repeatCount="indefinite"/></rect><circle cx="261" cy="175" r="4.5" fill="#38bdf8"><animate attributeName="r" values="3.5;6;3.5" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.95;0.35;0.95" dur="1.6s" repeatCount="indefinite"/></circle>
   <text x="354" y="179" fill="#38bdf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start">100–200%</text>
   <text x="20" y="206" fill="#f0f6fc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="start">Program Gen</text>
   <rect x="132" y="195" width="210" height="14" rx="7" fill="#212938"/>
-  <rect x="132" y="195" width="204" height="14" rx="7" fill="#34d399"/>
-  <rect x="132" y="195" width="26" height="14" rx="7" fill="#ffffff" opacity="0.32"><animate attributeName="x" values="132;310;132" dur="3.15s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.12;0.42;0.12" dur="3.15s" repeatCount="indefinite"/></rect>
+  <rect x="132" y="195" width="206" height="14" rx="7" fill="#34d399"/>
+  <rect x="132" y="195" width="38" height="14" rx="7" fill="#ffffff" opacity="0.38"><animate attributeName="x" values="132;300;132" dur="2.70s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.15;0.55;0.15" dur="2.70s" repeatCount="indefinite"/></rect><circle cx="333" cy="202" r="4.5" fill="#34d399"><animate attributeName="r" values="3.5;6;3.5" dur="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.95;0.35;0.95" dur="1.6s" repeatCount="indefinite"/></circle>
   <text x="354" y="206" fill="#34d399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start">200%–∞</text>
 </svg>

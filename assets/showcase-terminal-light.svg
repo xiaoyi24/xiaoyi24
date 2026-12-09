@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 214" role="img">
+  <title>Live Systems Terminal and YatCC-Embodied Simulation Showcase</title>
+  <style>
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.12; } }
+    @keyframes step { from { transform: rotate(-14deg); } to { transform: rotate(14deg); } }
+    @keyframes bob { 0%,100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes gridmove { from { stroke-dashoffset: 0; } to { stroke-dashoffset: -24; } }
+    @keyframes p1 { 0%,100% { opacity: 0.55; } 15%,35% { opacity: 1; } }
+    @keyframes p2 { 0%,25%,100% { opacity: 0.55; } 40%,60% { opacity: 1; } }
+    @keyframes p3 { 0%,50%,100% { opacity: 0.55; } 65%,85% { opacity: 1; } }
+    .cursor { animation: blink 1.0s infinite; }
+    .front-leg { animation: step .30s ease-in-out infinite alternate; }
+    .back-leg { animation: step .30s ease-in-out infinite alternate-reverse; }
+    .duck-bob { animation: bob .60s ease-in-out infinite; }
+    .floor-grid { stroke-dasharray: 8 8; animation: gridmove 1.2s linear infinite; }
+    .t1 { animation: p1 4.5s infinite; }
+    .t2 { animation: p2 4.5s infinite; }
+    .t3 { animation: p3 4.5s infinite; }
+  </style>
+  <defs>
+    <g id="term-robot-light"><g transform="translate(41 62)"><g transform="rotate(0)"><g class="back-leg">
+          <path d="M0 0 L-6 14 1 29" fill="none" stroke="#182a36" stroke-width="9"/>
+          <path d="M0 0 L-6 14 1 29" fill="none" stroke="#83999b" stroke-width="3"/>
+          <path d="M-5 -4 Q3 -7 6 0 L0 14 Q-3 20 -9 15 L-12 10Z" fill="#5595a6" stroke="#234655" stroke-width="1.6"/>
+          <circle cx="-5" cy="13" r="4" fill="#263640"/><circle cx="-5" cy="13" r="1.5" fill="#bac7bf"/>
+          <path d="M-4 26 L6 25 11 29 18 30 20 34 0 35 -6 32Z" fill="#da6a26" stroke="#673f2a" stroke-width="1.2"/>
+          <path d="M-3 32 L18 32" stroke="#f8ae48" stroke-width="2"/>
+        </g></g></g>
+    <path d="M25 48 Q30 40 48 40 L54 42 55 48 61 50 61 62 Q52 70 28 65 L23 60 Z" fill="#253941"/>
+    <path d="M21 48 Q24 39 39 39 L49 40 53 44 51 49 46 51 42 60 26 60 Q18 58 21 48Z" fill="#85cfd9" stroke="#285465" stroke-width="1.8"/>
+    <path d="M24 46 Q29 41 40 42 L46 43" stroke="#d2f0ee" fill="none" stroke-width="2.5"/>
+    <path d="M48 46 L58 45 63 51 61 59 54 62 49 58Z" fill="#507e8e"/>
+    <circle cx="52" cy="55" r="3" fill="#15252d"/>
+    <g transform="translate(49 65)"><g transform="rotate(0)"><g class="front-leg">
+          <path d="M0 0 L-6 14 1 29" fill="none" stroke="#182a36" stroke-width="9"/>
+          <path d="M0 0 L-6 14 1 29" fill="none" stroke="#83999b" stroke-width="3"/>
+          <path d="M-5 -4 Q3 -7 6 0 L0 14 Q-3 20 -9 15 L-12 10Z" fill="#8dd5df" stroke="#234655" stroke-width="1.6"/>
+          <circle cx="-5" cy="13" r="4" fill="#263640"/><circle cx="-5" cy="13" r="1.5" fill="#bac7bf"/>
+          <path d="M-4 26 L6 25 11 29 18 30 20 34 0 35 -6 32Z" fill="#ff8c32" stroke="#673f2a" stroke-width="1.2"/>
+          <path d="M-3 32 L18 32" stroke="#f8ae48" stroke-width="2"/>
+        </g></g></g>
+    <path d="M49 42 L47 34 56 28 53 21" stroke="#1e2d35" fill="none" stroke-width="9"/>
+    <path d="M50 41 L49 35 57 29 54 20" stroke="#80919a" fill="none" stroke-width="2"/>
+    <circle cx="48" cy="35" r="3.1" fill="#afc5c8" stroke="#182832" stroke-width="1.7"/>
+    <path d="M29 20 Q30 7 43 5 Q59 1 72 8 L78 16 76 25 65 29 34 26Z" fill="#89d5df" stroke="#2a4a59" stroke-width="1.8"/>
+    <path d="M34 15 Q40 4 57 7" fill="none" stroke="#d9f6f3" stroke-width="2.7"/>
+    <path d="M28 22 L65 25 79 19 83 22 80 27 65 32 32 28Z" fill="#fd813a" stroke="#9c4f2a" stroke-width="1.4"/>
+    <path d="M34 25 L65 28 79 23" stroke="#ffb75d" fill="none" stroke-width="1.5"/>
+    <path d="M62 11 Q69 6 75 12 L77 20 69 23 60 22Z" fill="#edaa39"/>
+    <ellipse cx="69" cy="16" rx="4.6" ry="5.1" fill="#162a31"/>
+    <circle cx="70" cy="14.5" r="1.4" fill="#b2ebed"/>
+    <path d="M40 15 L44 18 47 15 50 17" fill="none" stroke="#528d9e" stroke-width="1.5"/></g>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="959" height="213" rx="16" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+
+  <!-- Left: Research Terminal -->
+  <rect x="18" y="16" width="568" height="182" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="38" cy="34" r="5" fill="#ef4444"/>
+  <circle cx="54" cy="34" r="5" fill="#f59e0b"/>
+  <circle cx="70" cy="34" r="5" fill="#10b981"/>
+  <text x="92" y="38" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" text-anchor="start">xiaoyi24@arcsysu-lab  ~  research-runtime</text>
+  <line x1="18" y1="50" x2="586" y2="50" stroke="#cbd5e1" stroke-width="1"/>
+
+  <g class="t1">
+    <text x="34" y="72" fill="#0284c7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start">$ nsc build skill.md --all-targets</text>
+    <text x="34" y="90" fill="#059669" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" text-anchor="start">✓ SkIR lowered · SecOpt 94.8% blocked · &lt;10 ms · Claude +58%</text>
+  </g>
+  <g class="t2">
+    <text x="34" y="114" fill="#4f46e5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start">$ graphskill route --mwis --zero-conflict</text>
+    <text x="34" y="132" fill="#475569" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="600" text-anchor="start">✓ O(n log n) pruned · zero-conflict subgraph active</text>
+  </g>
+  <g class="t3">
+    <text x="34" y="156" fill="#d97706" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start">$ kernel-agent evolve --hardware-verify</text>
+    <rect x="315" y="145" width="7.5" height="13" rx="1.5" fill="#0284c7" class="cursor"/>
+  </g>
+
+  <!-- Live Telemetry Waveform -->
+  <rect x="44" y="180" width="6" height="8" rx="2" fill="#0284c7"><animate attributeName="height" values="4;10;4" dur="1.4s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="y" values="184;178;184" dur="1.4s" begin="0.00s" repeatCount="indefinite"/></rect><rect x="56" y="180" width="6" height="8" rx="2" fill="#4f46e5"><animate attributeName="height" values="4;17;4" dur="1.4s" begin="0.08s" repeatCount="indefinite"/><animate attributeName="y" values="184;171;184" dur="1.4s" begin="0.08s" repeatCount="indefinite"/></rect><rect x="68" y="180" width="6" height="8" rx="2" fill="#059669"><animate attributeName="height" values="4;14;4" dur="1.4s" begin="0.16s" repeatCount="indefinite"/><animate attributeName="y" values="184;174;184" dur="1.4s" begin="0.16s" repeatCount="indefinite"/></rect><rect x="80" y="180" width="6" height="8" rx="2" fill="#0284c7"><animate attributeName="height" values="4;11;4" dur="1.4s" begin="0.24s" repeatCount="indefinite"/><animate attributeName="y" values="184;177;184" dur="1.4s" begin="0.24s" repeatCount="indefinite"/></rect><rect x="92" y="180" width="6" height="8" rx="2" fill="#4f46e5"><animate attributeName="height" values="4;18;4" dur="1.4s" begin="0.32s" repeatCount="indefinite"/><animate attributeName="y" values="184;170;184" dur="1.4s" begin="0.32s" repeatCount="indefinite"/></rect><rect x="104" y="180" width="6" height="8" rx="2" fill="#059669"><animate attributeName="height" values="4;15;4" dur="1.4s" begin="0.40s" repeatCount="indefinite"/><animate attributeName="y" values="184;173;184" dur="1.4s" begin="0.40s" repeatCount="indefinite"/></rect><rect x="116" y="180" width="6" height="8" rx="2" fill="#0284c7"><animate attributeName="height" values="4;12;4" dur="1.4s" begin="0.48s" repeatCount="indefinite"/><animate attributeName="y" values="184;176;184" dur="1.4s" begin="0.48s" repeatCount="indefinite"/></rect><rect x="128" y="180" width="6" height="8" rx="2" fill="#4f46e5"><animate attributeName="height" values="4;19;4" dur="1.4s" begin="0.56s" repeatCount="indefinite"/><animate attributeName="y" values="184;169;184" dur="1.4s" begin="0.56s" repeatCount="indefinite"/></rect><rect x="140" y="180" width="6" height="8" rx="2" fill="#059669"><animate attributeName="height" values="4;16;4" dur="1.4s" begin="0.64s" repeatCount="indefinite"/><animate attributeName="y" values="184;172;184" dur="1.4s" begin="0.64s" repeatCount="indefinite"/></rect><rect x="152" y="180" width="6" height="8" rx="2" fill="#0284c7"><animate attributeName="height" values="4;13;4" dur="1.4s" begin="0.72s" repeatCount="indefinite"/><animate attributeName="y" values="184;175;184" dur="1.4s" begin="0.72s" repeatCount="indefinite"/></rect><rect x="164" y="180" width="6" height="8" rx="2" fill="#4f46e5"><animate attributeName="height" values="4;10;4" dur="1.4s" begin="0.80s" repeatCount="indefinite"/><animate attributeName="y" values="184;178;184" dur="1.4s" begin="0.80s" repeatCount="indefinite"/></rect><rect x="176" y="180" width="6" height="8" rx="2" fill="#059669"><animate attributeName="height" values="4;17;4" dur="1.4s" begin="0.88s" repeatCount="indefinite"/><animate attributeName="y" values="184;171;184" dur="1.4s" begin="0.88s" repeatCount="indefinite"/></rect><rect x="188" y="180" width="6" height="8" rx="2" fill="#0284c7"><animate attributeName="height" values="4;14;4" dur="1.4s" begin="0.96s" repeatCount="indefinite"/><animate attributeName="y" values="184;174;184" dur="1.4s" begin="0.96s" repeatCount="indefinite"/></rect><rect x="200" y="180" width="6" height="8" rx="2" fill="#4f46e5"><animate attributeName="height" values="4;11;4" dur="1.4s" begin="1.04s" repeatCount="indefinite"/><animate attributeName="y" values="184;177;184" dur="1.4s" begin="1.04s" repeatCount="indefinite"/></rect><rect x="212" y="180" width="6" height="8" rx="2" fill="#059669"><animate attributeName="height" values="4;18;4" dur="1.4s" begin="1.12s" repeatCount="indefinite"/><animate attributeName="y" values="184;170;184" dur="1.4s" begin="1.12s" repeatCount="indefinite"/></rect><rect x="224" y="180" width="6" height="8" rx="2" fill="#0284c7"><animate attributeName="height" values="4;15;4" dur="1.4s" begin="1.20s" repeatCount="indefinite"/><animate attributeName="y" values="184;173;184" dur="1.4s" begin="1.20s" repeatCount="indefinite"/></rect><rect x="236" y="180" width="6" height="8" rx="2" fill="#4f46e5"><animate attributeName="height" values="4;12;4" dur="1.4s" begin="1.28s" repeatCount="indefinite"/><animate attributeName="y" values="184;176;184" dur="1.4s" begin="1.28s" repeatCount="indefinite"/></rect><rect x="248" y="180" width="6" height="8" rx="2" fill="#059669"><animate attributeName="height" values="4;19;4" dur="1.4s" begin="1.36s" repeatCount="indefinite"/><animate attributeName="y" values="184;169;184" dur="1.4s" begin="1.36s" repeatCount="indefinite"/></rect>
+  <text x="272" y="185" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="600" text-anchor="start">LIVE WORKLOAD TELEMETRY · KERNEL + AGENT LOOP</text>
+
+  <!-- Right: YatCC-Embodied Live Motion Spotlight -->
+  <rect x="602" y="16" width="340" height="182" rx="12" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="622" y="40" fill="#0284c7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="start">YATCC-EMBODIED · LIVE SIMULATION</text>
+  <circle cx="920" cy="36" r="4.5" fill="#059669">
+    <animate attributeName="opacity" values="1;0.25;1" dur="1.6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- Sweeping Floor Grid Lines -->
+  <line x1="622" y1="158" x2="922" y2="158" stroke="#cbd5e1" stroke-width="1.5" class="floor-grid"/>
+  <line x1="636" y1="168" x2="908" y2="168" stroke="#0284c7" stroke-opacity="0.35" stroke-width="1.2" class="floor-grid"/>
+
+  <!-- Radar Rings -->
+  <circle cx="772" cy="106" r="18" fill="none" stroke="#0284c7" stroke-width="1.4">
+    <animate attributeName="r" values="18;62" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0" dur="2.2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="772" cy="106" r="18" fill="none" stroke="#059669" stroke-width="1.4">
+    <animate attributeName="r" values="18;62" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.7;0" dur="2.2s" begin="1.1s" repeatCount="indefinite"/>
+  </circle>
+
+  <ellipse cx="772" cy="156" rx="34" ry="6" fill="#cbd5e1" opacity="0.85"/>
+  <g class="duck-bob">
+    <g transform="translate(722, 52) scale(1.0)">
+      <use href="#term-robot-light"/>
+    </g>
+  </g>
+  <text x="772" y="186" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="600" text-anchor="middle">Open Interactive MicroDuck Workspace →</text>
+</svg>

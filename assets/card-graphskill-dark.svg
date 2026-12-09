@@ -1,5 +1,9 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 236" role="img">
   <title>GraphSkill &amp; CAPER — Topology Routing and GPU SLO Arbitration</title>
+  <style>
+    @keyframes gs-flow { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+    .gs-laser { stroke-dasharray: 6 4; animation: gs-flow 1.0s linear infinite; }
+  </style>
   <defs>
     <path id="gs-route-dark" d="M54,138 L152,120 L254,120 L358,138" fill="none"/>
   </defs>
@@ -16,13 +20,13 @@
   <rect x="20" y="102" width="428" height="66" rx="10" fill="#1c2432" stroke="#263042" stroke-width="1"/>
 
   <!-- Active Routing Path Edges -->
-  <line x1="54" y1="138" x2="152" y2="120" stroke="#38bdf8" stroke-width="2"/>
-  <line x1="152" y1="120" x2="254" y2="120" stroke="#818cf8" stroke-width="2"/>
-  <line x1="254" y1="120" x2="358" y2="138" stroke="#34d399" stroke-width="2"/>
+  <line x1="54" y1="138" x2="152" y2="120" stroke="#38bdf8" stroke-width="2" class="gs-laser"/>
+  <line x1="152" y1="120" x2="254" y2="120" stroke="#818cf8" stroke-width="2" class="gs-laser"/>
+  <line x1="254" y1="120" x2="358" y2="138" stroke="#34d399" stroke-width="2" class="gs-laser"/>
 
   <!-- Pruned Conflict Edge -->
-  <line x1="152" y1="120" x2="254" y2="152" stroke="#f87171" stroke-width="1.6" stroke-dasharray="4 3">
-    <animate attributeName="opacity" values="0.9;0.15;0.9" dur="2.2s" repeatCount="indefinite"/>
+  <line x1="152" y1="120" x2="254" y2="152" stroke="#f87171" stroke-width="1.8" stroke-dasharray="4 3">
+    <animate attributeName="opacity" values="0.95;0.15;0.95" dur="1.9s" repeatCount="indefinite"/>
   </line>
 
   <!-- Graph Nodes -->
@@ -36,7 +40,7 @@
   <text x="254" y="124" fill="#818cf8" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">1-Hop</text>
 
   <rect x="218" y="140" width="72" height="22" rx="6" fill="#45121b" stroke="#f87171" stroke-opacity="0.7" stroke-width="1">
-    <animate attributeName="opacity" values="0.95;0.35;0.95" dur="2.2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.95;0.35;0.95" dur="1.9s" repeatCount="indefinite"/>
   </rect>
   <text x="254" y="155" fill="#f87171" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="9.5" font-weight="700" text-anchor="middle">Pruned</text>
 
@@ -44,12 +48,8 @@
   <text x="377" y="137" fill="#34d399" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10.5" font-weight="700" text-anchor="middle">MWIS Ready</text>
   <text x="377" y="149" fill="#94a3b8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9" font-weight="600" text-anchor="middle">Zero-Conflict</text>
 
-  <!-- Traveling Routing Pulse -->
-  <circle r="4" fill="#38bdf8">
-    <animateMotion dur="2.6s" repeatCount="indefinite">
-      <mpath href="#gs-route-dark"/>
-    </animateMotion>
-  </circle>
+  <!-- Haloed Routing Pulse -->
+  <g><circle r="7.5" fill="#38bdf8" opacity="0.32"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite"><mpath href="#gs-route-dark"/></animateMotion></circle><circle r="4.2" fill="#38bdf8"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite"><mpath href="#gs-route-dark"/></animateMotion></circle></g>
 
   <!-- Chips -->
   <rect x="20" y="178" width="128" height="32" rx="8" fill="#1c2432" stroke="#263042" stroke-width="1"/>
