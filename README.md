@@ -5,7 +5,7 @@ I'm **Yi Xiao**, a computer science undergraduate at Sun Yat-sen University work
 <table>
 <tr>
 <td width="50%" valign="top"><a href="https://arxiv.org/abs/2605.03353"><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/skcc-feature.png"><img src="./assets/skcc-feature.gif" alt="SkCC · Published at the AgentSkills ’26 Workshop"></picture></a><br><strong>58% relative gain in Claude Code pass@1 on SkillsBench.</strong> In our paired evaluation, Claude Code passed 21.1% of tasks with the original skills and 33.3% with SkCC-compiled skills. I contributed to the implementation and evaluation.<br><a href="https://arxiv.org/abs/2605.03353">Read the paper</a> · <a href="https://github.com/Nexa-Language/Skill-Compiler">Code</a></td>
-<td width="50%" valign="top"><a name="kernel-research"></a><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/kernel-feature.png"><img src="./assets/kernel-feature.gif" alt="Kernel generation · Current research"></picture><br>I study how an agent chooses its next edit after checking a kernel’s output and measuring its runtime on hardware.<br><a href="#kernel-generation">My research question ↓</a>
+<td width="50%" valign="top"><a name="kernel-research"></a><picture><source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiaoyi24/xiaoyi24/main/assets/kernel-feature.png"><img src="./assets/kernel-feature.gif" alt="Kernel generation · Current research"></picture><br>I study what becomes possible when an agent can change the kernel implementation itself, including how it tiles the work and moves data through memory.<br><a href="#kernel-generation">My research question ↓</a>
 </td>
 </tr>
 </table>
@@ -37,11 +37,11 @@ AgentSkills '26 Workshop at ACM CAIS 2026 · [Code](https://github.com/Nexa-Lang
 
 ## Kernel generation
 
-A compiler can optimize a given program, and a scheduler can decide when and where it runs. I’m interested in giving an agent one more choice: **which kernel implementation to try next**.
+**What is the optimizer allowed to change?** A compiler can transform a given program. A runtime scheduler can change when tasks run and which resources they use. With agent-driven kernel generation, the implementation itself becomes a design choice: the agent can rewrite how work is tiled, where data is reused, or which operations are fused.
 
-![A person defines reference outputs and a performance target. The agent rewrites the kernel, compiles it, checks numerical correctness, and uses measured runtime to guide the next edit.](./assets/kernel-feedback-loop.png)
+![Expanding the scope of optimization. Illustrative ranges from my slide: compiler optimization, 1–3%; runtime scheduling, 10–30%; kernel rewriting, 100–300%.](./assets/kernel-optimization-scope.png)
 
-I would compare each correct candidate with a baseline on the same hardware and inputs. The question is what the agent can learn from a slower run: does it have enough evidence to choose a better edit?
+My research question is when that extra freedom pays off. I would first check numerical correctness against a reference, then compare each candidate with a specified baseline on the same hardware and inputs.
 
 *Experiment write-up to follow.*
 
