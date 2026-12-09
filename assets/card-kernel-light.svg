@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 232" role="img">
+  <title>Agentic GPU Kernel Rewriting and Program Generation</title>
+  <rect x="0.5" y="0.5" width="467" height="231" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="20" y="18" width="266" height="24" rx="12.0" fill="#d1fae5" stroke="#059669" stroke-width="1"/>
+<text x="153.0" y="33.6" fill="#059669" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" text-anchor="middle" >CURRENT FRONTIER · MLSYS &amp; KERNELS</text>
+  <text x="20" y="70" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" text-anchor="start" >Agentic Kernel &amp; Program Gen</text>
+  <text x="20" y="91" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Closed-Loop Hardware-Verified Code Evolution</text>
+  
+  <text x="20" y="125" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" text-anchor="start" >Compiler</text>
+  <rect x="132" y="114" width="210" height="14" rx="7" fill="#e2e8f0"/>
+  <rect x="132" y="114" width="18" height="14" rx="7" fill="#64748b"/>
+  <text x="354" y="125" fill="#64748b" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start" >1–3%</text>
+  <text x="20" y="152" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="500" text-anchor="start" >Scheduler</text>
+  <rect x="132" y="141" width="210" height="14" rx="7" fill="#e2e8f0"/>
+  <rect x="132" y="141" width="46" height="14" rx="7" fill="#4f46e5"/>
+  <text x="354" y="152" fill="#4f46e5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start" >10–30%</text>
+  <text x="20" y="179" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="start" >Kernel Rewrite</text>
+  <rect x="132" y="168" width="210" height="14" rx="7" fill="#e2e8f0"/>
+  <rect x="132" y="168" width="130" height="14" rx="7" fill="#0284c7"/>
+  <text x="354" y="179" fill="#0284c7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start" >100–200%</text>
+  <text x="20" y="206" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" text-anchor="start" >Program Gen</text>
+  <rect x="132" y="195" width="210" height="14" rx="7" fill="#e2e8f0"/>
+  <rect x="132" y="195" width="198" height="14" rx="7" fill="#059669"/>
+  <text x="354" y="206" fill="#059669" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11.5" font-weight="700" text-anchor="start" >200%–∞</text>
+</svg>

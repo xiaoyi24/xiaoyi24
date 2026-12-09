@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 116" role="img">
+  <title>Research and academic impact metrics for Yi Xiao</title>
+  
+  <rect x="0.5" y="0.5" width="227" height="115" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="16" y="12" width="38" height="3.5" rx="1.75" fill="#0284c7"/>
+  <text x="16" y="54" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start" >+58%</text>
+  <text x="16" y="78" fill="#0284c7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" >Claude Code Pass@1</text>
+  <text x="16" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start" >21.1% → 33.3% · SkCC (CAIS &#x27;26)</text>
+  <rect x="244.5" y="0.5" width="227" height="115" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="260" y="12" width="38" height="3.5" rx="1.75" fill="#4f46e5"/>
+  <text x="260" y="54" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start" >3 Papers</text>
+  <text x="260" y="78" fill="#4f46e5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" >Published &amp; In Review</text>
+  <text x="260" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start" >1 ACM CAIS &#x27;26 · 2 Manuscripts</text>
+  <rect x="488.5" y="0.5" width="227" height="115" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="504" y="12" width="38" height="3.5" rx="1.75" fill="#059669"/>
+  <text x="504" y="54" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start" >&lt;10 ms</text>
+  <text x="504" y="78" fill="#059669" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" >Rust Skill Compiler</text>
+  <text x="504" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start" >94.8% Sec · 10–46% Token Cut</text>
+  <rect x="732.5" y="0.5" width="227" height="115" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="748" y="12" width="38" height="3.5" rx="1.75" fill="#d97706"/>
+  <text x="748" y="54" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="30" font-weight="800" text-anchor="start" >Top 15%</text>
+  <text x="748" y="78" fill="#d97706" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="700" text-anchor="start" >SYSU CS · 88+ Avg</text>
+  <text x="748" y="98" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="500" text-anchor="start" >CCEC 2nd · MCM HM · Silver</text>
+</svg>

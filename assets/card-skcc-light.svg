@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 468 232" role="img">
+  <title>SkCC — Portable and Secure Skill Compilation for LLM Agents</title>
+  <rect x="0.5" y="0.5" width="467" height="231" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <rect x="20" y="18" width="254" height="24" rx="12.0" fill="#e0f2fe" stroke="#0284c7" stroke-width="1"/>
+<text x="147.0" y="33.6" fill="#0284c7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="10" font-weight="700" text-anchor="middle" >PUBLISHED · ACM CAIS 2026 · 25+ ★</text>
+  <text x="20" y="70" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" font-weight="800" text-anchor="start" >SkCC — Skill Compiler</text>
+  <text x="20" y="91" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="start" >Write Once, Run Anywhere for Cross-Framework LLM Agents</text>
+
+  <!-- 4-Stage Pipeline -->
+  <rect x="20" y="110" width="80" height="48" rx="8" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="60" y="131" fill="#0f172a" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle" >SKILL.md</text>
+  <text x="60" y="147" fill="#64748b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle" >Source</text>
+
+  <line x1="100" y1="134" x2="112" y2="134" stroke="#0284c7" stroke-width="1.5"/>
+  <polygon points="110,130 110,138 116,134" fill="#0284c7"/>
+
+  <rect x="116" y="110" width="70" height="48" rx="8" fill="#e0f2fe" stroke="#0284c7" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="151" y="131" fill="#0284c7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle" >SkIR</text>
+  <text x="151" y="147" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle" >Typed IR</text>
+
+  <line x1="186" y1="134" x2="198" y2="134" stroke="#4f46e5" stroke-width="1.5"/>
+  <polygon points="196,130 196,138 202,134" fill="#4f46e5"/>
+
+  <rect x="202" y="110" width="80" height="48" rx="8" fill="#e0e7ff" stroke="#4f46e5" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="242" y="131" fill="#4f46e5" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle" >SecOpt</text>
+  <text x="242" y="147" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10" font-weight="500" text-anchor="middle" >94.8% Trig</text>
+
+  <line x1="282" y1="134" x2="294" y2="134" stroke="#059669" stroke-width="1.5"/>
+  <polygon points="292,130 292,138 298,134" fill="#059669"/>
+
+  <rect x="298" y="110" width="150" height="48" rx="8" fill="#d1fae5" stroke="#059669" stroke-opacity="0.55" stroke-width="1"/>
+  <text x="373" y="131" fill="#059669" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle" >4 Agent Targets</text>
+  <text x="373" y="147" fill="#475569" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="9.5" font-weight="500" text-anchor="middle" >Claude · Codex · Gem · Kimi</text>
+
+  <!-- Metric Chips -->
+  <rect x="20" y="176" width="126" height="32" rx="8" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1"/>
+<text x="83.0" y="196.8" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle" >+58% Claude Code</text>
+  <rect x="156" y="176" width="108" height="32" rx="8" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1"/>
+<text x="210.0" y="196.8" fill="#0f172a" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle" >+39% Kimi CLI</text>
+  <rect x="274" y="176" width="84" height="32" rx="8" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1"/>
+<text x="316.0" y="196.8" fill="#0284c7" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700" text-anchor="middle" >O(m+n)</text>
+  <rect x="368" y="176" width="80" height="32" rx="8" fill="#eef2f6" stroke="#cbd5e1" stroke-width="1"/>
+<text x="408.0" y="196.8" fill="#d97706" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11" font-weight="700" text-anchor="middle" >Rust 1.85+</text>
+</svg>
