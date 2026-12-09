@@ -23,7 +23,7 @@
 <text x="593" y="146" fill="#ffd08b" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="44">3</text>
 <text x="593" y="179" fill="#d7d4e8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="16">Longest streak</text>
 <text x="593" y="201" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">days</text>
-<text x="776" y="146" fill="#c1abff" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="44">78</text>
+<text x="776" y="146" fill="#c1abff" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="44">82</text>
 <text x="776" y="179" fill="#d7d4e8" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="16">Indexed commits</text>
 <text x="776" y="201" fill="#bcb4cd" font-family="DejaVu Sans,Arial,sans-serif" font-weight="400" font-size="13">public, unique SHAs</text>
 </svg>
