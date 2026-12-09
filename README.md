@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="#selected-projects"><img src="./assets/projects.png" width="104" alt="Projects"></a>
-  <a href="#paper"><img src="./assets/paper.png" width="104" alt="Paper"></a>
+  <a href="#papers"><img src="./assets/paper.png" width="104" alt="Papers"></a>
   <a href="#honors"><img src="./assets/honors.png" width="104" alt="Honors"></a>
   <a href="mailto:xiaoy398@mail2.sysu.edu.cn"><img src="./assets/email.png" width="104" alt="Email"></a>
 </p>
@@ -29,11 +29,17 @@ I'm Yi Xiao, a computer science undergraduate at Sun Yat-sen University and a me
 
 What should an agent do when its latest edit makes a kernel slower? In my experiments, I first check the output against a reference implementation. Then I compare the candidate and baseline on the same hardware, with the same inputs and timing procedure. The decision I care about is which observation should guide the next edit.
 
-## Paper
+## Papers
 
 **[SkCC: Portable and Secure Skill Compilation for Cross-Framework LLM Agents](https://arxiv.org/abs/2605.03353)**<br>
 Yipeng Ouyang, **Yi Xiao**, Yuhao Gu, Xianwei Zhang<br>
 AgentSkills '26 Workshop at ACM CAIS 2026 · [Code](https://github.com/Nexa-Language/Skill-Compiler)
+
+**GraphSkill: Topology-Aware Dynamic Skill Routing for LLM Agents via Graph-Enhanced Retrieval**<br>
+Second author · Manuscript · [Code](https://github.com/ouyangyipeng/Graph-Skill)
+
+**CAPER: SLO-Driven Cross-Layer GPU Resource Arbitration across Application Frameworks**<br>
+Third author · Under review
 
 ## Honors
 
