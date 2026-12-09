@@ -1,38 +1,37 @@
-![肖懿 Yi Xiao｜中山大学计算机学院 · arcSYSu Lab｜像素实验台上的 MicroDuck 与 kernel 分块](./assets/owen-lab.gif)
+![Yi Xiao (Owen), Sun Yat-sen University and arcSYSu Lab. A pixel-art MicroDuck walks between a terminal and a tiled kernel.](./assets/owen-lab.gif)
 
 <p align="center">
-  <a href="#代表项目"><img src="./assets/projects.png" width="104" alt="代表项目"></a>
-  <a href="#研究论文"><img src="./assets/paper.png" width="104" alt="研究论文"></a>
-  <a href="#竞赛荣誉"><img src="./assets/honors.png" width="104" alt="竞赛荣誉"></a>
-  <a href="mailto:xiaoy398@mail2.sysu.edu.cn"><img src="./assets/email.png" width="104" alt="联系我"></a>
+  <a href="#selected-projects"><img src="./assets/projects.png" width="104" alt="Projects"></a>
+  <a href="#paper"><img src="./assets/paper.png" width="104" alt="Paper"></a>
+  <a href="#honors"><img src="./assets/honors.png" width="104" alt="Honors"></a>
+  <a href="mailto:xiaoy398@mail2.sysu.edu.cn"><img src="./assets/email.png" width="104" alt="Email"></a>
 </p>
 
-我是肖懿（Owen），在中山大学读计算机。**我现在做的是让 Agent 持续优化 kernel。** 第一版代码写出来以后，我更关心第二版：如果改完反而跑慢了，Agent 能从测量结果里看出什么，下一次该改哪里？
+I'm Owen, a computer science undergraduate at Sun Yat-sen University and a member of arcSYSu Lab. **I study how agents write and improve machine learning kernels.** The part I find most interesting comes after the first working version. If a change makes a kernel slower, what can the agent learn from that run before it edits the code again?
 
-我最早做的是 Agent Skill。到现在，我依然看好递归自我改进（RSI），也一直在想，Agent 改进了自己的本领，具体能用在哪儿。**人、机器人、系统**是我最想做的三个方向。人的经验可以写成 Skill，给下一个遇到同样问题的人用；机器人迈一步、转个弯，动作本身就是反馈；到了系统里，一段代码算得对不对、跑得快不快，可以直接上机验证。
+I started out working on agent skills. That got me interested in recursive self-improvement and in three places where I'd like to see better agents at work. **For people**, an agent can reuse a procedure someone took the trouble to write down. **In robotics**, watching a robot stumble on a turn gives the agent something concrete to investigate. **In computer systems**, we can run the generated program and measure exactly what changed. That's where I spend most of my time today.
 
-## 代表项目
+## Selected projects
 
-| 方向 | 项目 | 我做的事 |
+| Area | Project | My work |
 | :--- | :--- | :--- |
-| 🟣 人 | [SkCC](https://github.com/Nexa-Language/Skill-Compiler) | 把同一份 Skill 编译到 Claude Code、Codex 等工具。我参与了编译器实现、实验和论文写作。 |
-| 🟣 人 | [Graph-Skill](https://github.com/ouyangyipeng/Graph-Skill) | 有些 Skill 需要搭配使用，有些彼此冲突。我们把这些关系记在图里，再按任务挑选。我参与了实现和实验。 |
-| 🟠 机器人 | [YatCC-MicroDuck](https://github.com/arcsysu/YatCC-AI/tree/main/public/cases/embodied) | 我在 arcSYSu 参与了 YatCC-OL 和 YatCC-Embodied 的设计与开发。MicroDuck 是其中的具身案例：在仿真里观察行走和转向，用同样的条件比较运动策略。 |
-| 🟢 系统 | **Agent 生成与优化 kernel** | 这是我目前的研究重点。每次修改先对照参考实现检查数值，再固定硬件、输入和计时方式与 baseline 比较，用结果决定下一轮实验。 |
+| 🟢 Systems | **Kernel generation and optimization** | I study how an agent chooses its next edit. I first check numerical correctness against a reference, then time the kernel against a baseline on the same hardware and inputs. |
+| 🟠 Robotics | [YatCC-MicroDuck](https://github.com/arcsysu/YatCC-AI/tree/main/public/cases/embodied) | I helped design and build YatCC-OL and YatCC-Embodied. The MicroDuck simulation lets us watch the robot walk and turn, then compare motion policies under the same conditions. |
+| 🟣 People | [SkCC](https://github.com/Nexa-Language/Skill-Compiler) | We built a way to write a skill once and use it across agent tools, including Claude Code and Codex. I contributed to the implementation, experiments, and paper. |
+| 🟣 People | [Graph-Skill](https://github.com/ouyangyipeng/Graph-Skill) | Some skills work together and others conflict. We use a graph of those relationships to select skills for a task. I contributed code and ran experiments. |
 
-## 研究论文
+## Paper
 
 **[SkCC: Portable and Secure Skill Compilation for Cross-Framework LLM Agents](https://arxiv.org/abs/2605.03353)**<br>
 Yipeng Ouyang, **Yi Xiao**, Yuhao Gu, Xianwei Zhang<br>
-ACM CAIS 2026 · AgentSkills ’26 Workshop　 /　 [项目代码 ↗](https://github.com/Nexa-Language/Skill-Compiler)
+AgentSkills '26 Workshop at ACM CAIS 2026 · [Code](https://github.com/Nexa-Language/Skill-Compiler)
 
-## 竞赛荣誉
+## Honors
 
-| | 竞赛 | 成绩 |
-| :---: | :--- | :--- |
-| 🖥️ | CCEC 2026 全国计算机教学案例设计比赛 · 编译器与编程语言赛道 | 团队二等奖 · YatCC |
-| 📐 | 2026 美国大学生数学建模竞赛 | Honorable Mention（H 奖） |
-| 📊 | 全国大学生数学建模竞赛 | 省级三等奖 |
+| Competition | Award |
+| :--- | :--- |
+| 🖥️ CCEC 2026 teaching case competition, Compilers and Programming Languages track | Second prize, YatCC team |
+| 📐 2026 Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling | Honorable Mention |
+| 📊 China Undergraduate Mathematical Contest in Modeling | Provincial third prize |
 
-如果你也在做 MLSys、编译器或 Agent，欢迎写信聊实验、研究合作和实习机会。<br>
-**[xiaoy398@mail2.sysu.edu.cn](mailto:xiaoy398@mail2.sysu.edu.cn)**
+I'm happy to hear from people working on AI agents, code generation, or embodied AI, especially about research collaborations and internships. [Email me](mailto:xiaoy398@mail2.sysu.edu.cn).
